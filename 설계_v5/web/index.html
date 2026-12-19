@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>가정일 로봇 v5 전체 조립</title>
+<meta name="claude:search" content="바퀴 달린 가정일 로봇 설계 v5 의 전체 조립 그림 모음. 솔리드웍스 조립품을 앞, 뒤, 옆, 위, 밑에서 찍은 그림과 승강부를 맨 위로 올린 그림, 이동부만 따로 찍은 그림을 위에서 아래로 넘겨 본다. 밝은 바탕에 그림과 짧은 설명이 한 줄로 이어지는 갤러리.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root {
+  --bg: #f3f1ec; --ink: #1c1b19; --mute: #6a665f; --line: #d9d5cc; --card: #ffffff; --accent: #b3261e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161514; --ink: #ece9e3; --mute: #a39e95; --line: #34322e; --card: #201f1d; --accent: #ff8a7f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161514; --ink: #ece9e3; --mute: #a39e95; --line: #34322e; --card: #201f1d; --accent: #ff8a7f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.6 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  word-break: keep-all;
+}
+main { max-width: 760px; margin: 0 auto; padding: 28px 16px 56px; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 6px; letter-spacing: -0.02em; }
+.lead { color: var(--mute); margin: 0 0 20px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 0 0 8px; }
+.facts div { background: var(--card); padding: 12px 14px; }
+.facts dt { font-size: 0.8rem; color: var(--mute); }
+.facts dd { margin: 2px 0 0; font-size: 1.15rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.facts small { display: block; font-weight: 400; font-size: 0.8rem; color: var(--mute); }
+.note { font-size: 0.85rem; color: var(--mute); margin: 0 0 28px; }
+h2 { font-size: 1.05rem; margin: 36px 0 12px; padding-top: 14px; border-top: 2px solid var(--ink); }
+figure { margin: 0 0 22px; }
+figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #e9e9e9; }
+figcaption { margin-top: 8px; font-size: 0.92rem; }
+figcaption b { color: var(--accent); font-weight: 650; }
+@media (min-width: 620px) { .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<main>
+  <h1>가정일 로봇 v5 전체 조립</h1>
+  <p class="lead">솔리드웍스 조립품 <code>로봇_v5.SLDASM</code> 을 그대로 찍은 그림이다. 부품 61개에 이동부 하위 조립품 19개.</p>
+
+  <dl class="facts">
+    <div><dt>무게</dt><dd>22.1 kg</dd></div>
+    <div><dt>값</dt><dd>115만 원<small>v4 는 153만 원</small></dd></div>
+    <div><dt>승강 범위</dt><dd>190~820 mm</dd></div>
+    <div><dt>간섭</dt><dd>0곳<small>높이 190·500·820</small></dd></div>
+  </dl>
+  <p class="note">검은 것은 출력 부품(검은 PLA), 은색은 알루미늄 프로파일, 밝은 회색 상자는 SO-101 팔을 접은 자세의 바깥 크기로 단순화한 것이다. 나사는 그리지 않았다.</p>
+
+  <h2>주행 자세 (승강 맨 아래)</h2>
+  <figure>
+    <img src="img/front-left.jpg" alt="앞 왼쪽 위에서 본 로봇 전체. 앞에 접은 팔 둘과 캐스터, 가운데 기둥, 뒤에 바구니와 큰 바퀴" width="931" height="1200">
+    <figcaption><b>앞 왼쪽.</b> 앞에 팔 둘과 카메라, 가운데 기둥, 뒤에 배터리 칸과 바구니. 기둥 꼭대기의 빨간 것이 비상정지 버튼, 앞 가로대의 검은 판이 충전 접점 범퍼다.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/rear-right.jpg" alt="뒤 오른쪽 위에서 본 로봇 전체. 허브 모터 바퀴 둘 사이에 파란 배터리" width="908" height="1200">
+    <figcaption><b>뒤 오른쪽.</b> 허브 모터 바퀴 둘 사이에 배터리(파란색)가 낮게 걸려 있다. 그 위가 전장 덮개와 바구니, 기둥 뒤는 뒤판 4장.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/side.jpg" alt="옆에서 본 로봇. 뒤에 큰 구동 바퀴, 앞에 작은 캐스터" width="955" height="1200">
+    <figcaption><b>옆.</b> 뒤 구동 바퀴 Ø200, 앞 캐스터 Ø100. 뼈대는 바닥에서 127~147 mm 한 층이다.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/front.jpg" alt="정면에서 본 로봇" width="908" height="1200">
+    <figcaption><b>앞.</b> 기둥 둘 사이로 승강 나사(T8)가 지나간다.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/top.jpg" alt="위에서 본 로봇. 위쪽이 뒤, 아래쪽이 앞" width="908" height="1200">
+    <figcaption><b>위.</b> 그림 위쪽이 로봇 뒤다. 바퀴 바깥 폭 약 435 mm.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/bottom.jpg" alt="밑에서 본 로봇. 프로파일 뼈대와 캐스터 둘, 구동 바퀴 둘" width="908" height="1200">
+    <figcaption><b>밑.</b> 옆 세로대 둘에 앞 가로대와 기둥 받침대를 걸친 뼈대. 구동 바퀴 축은 축 받침(SK16) 둘씩으로 세로대 밑에 물린다.</figcaption>
+  </figure>
+
+  <h2>승강 맨 위 (820 mm)</h2>
+  <figure>
+    <img src="img/raised-front-left.jpg" alt="이동부를 기둥 맨 위로 올린 로봇을 앞 왼쪽에서 본 모습" width="908" height="1200">
+    <figcaption><b>앞 왼쪽.</b> 이동부가 올라가면 기둥 밑의 승강 모터와 나사가 보인다.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/raised-side.jpg" alt="이동부를 맨 위로 올린 로봇을 옆에서 본 모습" width="920" height="1200">
+    <figcaption><b>옆.</b> 이 자세에서 양팔을 뻗고 0.5 kg 씩 들어도 넘어짐 각이 앞 30.7°, 뒤 28.6°, 옆 26.4° 다.</figcaption>
+  </figure>
+
+  <h2>이동부만</h2>
+  <figure>
+    <img src="img/carriage.jpg" alt="이동부 하위 조립품을 앞에서 본 모습. 어깨 막대 위에 팔 둘, 가운데 카메라 대" width="1030" height="1200">
+    <figcaption><b>앞.</b> 어깨 막대(2080) 양 끝에 팔 받침과 팔, 가운데에 카메라 대와 D435.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/carriage-rear.jpg" alt="이동부 하위 조립품을 뒤에서 본 모습. 이동판에 레일 블록 넷과 너트 받침" width="1060" height="1200">
+    <figcaption><b>뒤.</b> 이동판에 레일 블록(MGN12H) 넷과 너트 받침이 붙는다. 여기가 기둥의 레일과 나사에 물리는 면이다.</figcaption>
+  </figure>
+</main>
+</body>
+</html>
