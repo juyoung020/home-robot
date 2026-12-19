@@ -1,0 +1,878 @@
+[
+ {
+  "name": "구동 바퀴 왼(호버보드 6.5인치)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   165.0,
+   49.0,
+   165.0
+  ],
+  "volume_cm3": 995.1,
+  "fits256": true
+ },
+ {
+  "name": "바퀴 축 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   16.0,
+   50.0,
+   16.0
+  ],
+  "volume_cm3": 10.1,
+  "fits256": true
+ },
+ {
+  "name": "축 고정대 위 왼(ㄴ자)",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   60.0,
+   37.0,
+   77.5
+  ],
+  "volume_cm3": 113.3,
+  "fits256": true
+ },
+ {
+  "name": "축 고정대 아래 왼",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   60.0,
+   37.0,
+   27.5
+  ],
+  "volume_cm3": 56.3,
+  "fits256": true
+ },
+ {
+  "name": "옆 가로대 3030 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   545.0,
+   30.0,
+   30.0
+  ],
+  "volume_cm3": 329.6,
+  "fits256": false
+ },
+ {
+  "name": "가로대 덮개 뒤 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   140.0,
+   107.0,
+   51.3
+  ],
+  "volume_cm3": 67.6,
+  "fits256": true
+ },
+ {
+  "name": "가로대 덮개 앞 + 흙받기 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   141.6,
+   107.0,
+   64.5
+  ],
+  "volume_cm3": 74.9,
+  "fits256": true
+ },
+ {
+  "name": "충전 접점 코 왼",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   47.0,
+   30.0,
+   30.0
+  ],
+  "volume_cm3": 33.3,
+  "fits256": true
+ },
+ {
+  "name": "충전 접점 판 왼(+)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   1.5,
+   26.0,
+   26.0
+  ],
+  "volume_cm3": 1.0,
+  "fits256": true
+ },
+ {
+  "name": "몸통 앞 기둥 2020 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   120.0
+  ],
+  "volume_cm3": 30.1,
+  "fits256": true
+ },
+ {
+  "name": "몸통 뒤 기둥 2020 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   90.0
+  ],
+  "volume_cm3": 22.6,
+  "fits256": true
+ },
+ {
+  "name": "몸통 윗 옆대 2020 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   285.0,
+   20.0,
+   20.0
+  ],
+  "volume_cm3": 71.6,
+  "fits256": false
+ },
+ {
+  "name": "허리 버팀대 2020 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   146.5,
+   104.5,
+   88.2
+  ],
+  "volume_cm3": 67.4,
+  "fits256": true
+ },
+ {
+  "name": "구동 바퀴 오른(호버보드 6.5인치)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   165.0,
+   49.0,
+   165.0
+  ],
+  "volume_cm3": 995.1,
+  "fits256": true
+ },
+ {
+  "name": "바퀴 축 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   16.0,
+   50.0,
+   16.0
+  ],
+  "volume_cm3": 10.1,
+  "fits256": true
+ },
+ {
+  "name": "축 고정대 위 오른(ㄴ자)",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   60.0,
+   37.0,
+   77.5
+  ],
+  "volume_cm3": 113.3,
+  "fits256": true
+ },
+ {
+  "name": "축 고정대 아래 오른",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   60.0,
+   37.0,
+   27.5
+  ],
+  "volume_cm3": 56.3,
+  "fits256": true
+ },
+ {
+  "name": "옆 가로대 3030 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   545.0,
+   30.0,
+   30.0
+  ],
+  "volume_cm3": 329.6,
+  "fits256": false
+ },
+ {
+  "name": "가로대 덮개 뒤 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   140.0,
+   107.0,
+   51.3
+  ],
+  "volume_cm3": 67.6,
+  "fits256": true
+ },
+ {
+  "name": "가로대 덮개 앞 + 흙받기 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   141.6,
+   107.0,
+   64.5
+  ],
+  "volume_cm3": 74.9,
+  "fits256": true
+ },
+ {
+  "name": "충전 접점 코 오른",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   47.0,
+   30.0,
+   30.0
+  ],
+  "volume_cm3": 33.3,
+  "fits256": true
+ },
+ {
+  "name": "충전 접점 판 오른(-)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   1.5,
+   26.0,
+   26.0
+  ],
+  "volume_cm3": 1.0,
+  "fits256": true
+ },
+ {
+  "name": "몸통 앞 기둥 2020 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   120.0
+  ],
+  "volume_cm3": 30.1,
+  "fits256": true
+ },
+ {
+  "name": "몸통 뒤 기둥 2020 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   90.0
+  ],
+  "volume_cm3": 22.6,
+  "fits256": true
+ },
+ {
+  "name": "몸통 윗 옆대 2020 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   285.0,
+   20.0,
+   20.0
+  ],
+  "volume_cm3": 71.6,
+  "fits256": false
+ },
+ {
+  "name": "허리 버팀대 2020 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   146.5,
+   104.5,
+   88.2
+  ],
+  "volume_cm3": 67.4,
+  "fits256": true
+ },
+ {
+  "name": "기둥 밑 가로대 3030 (-180)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   30.0,
+   320.0,
+   30.0
+  ],
+  "volume_cm3": 193.5,
+  "fits256": false
+ },
+ {
+  "name": "기둥 밑 가로대 3030 (-130)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   30.0,
+   320.0,
+   30.0
+  ],
+  "volume_cm3": 193.5,
+  "fits256": false
+ },
+ {
+  "name": "뒤 가로대 3030(위에 얹음)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   30.0,
+   380.0,
+   30.0
+  ],
+  "volume_cm3": 229.8,
+  "fits256": false
+ },
+ {
+  "name": "기둥 4080",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   80.0,
+   40.0,
+   900.0
+  ],
+  "volume_cm3": 2481.5,
+  "fits256": false
+ },
+ {
+  "name": "레일 MGN12",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   8.0,
+   12.0,
+   890.0
+  ],
+  "volume_cm3": 85.4,
+  "fits256": false
+ },
+ {
+  "name": "몸통 윗 뒷대 2020",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   330.0,
+   20.0
+  ],
+  "volume_cm3": 82.9,
+  "fits256": false
+ },
+ {
+  "name": "기둥 허리 가로대 3030",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   30.0,
+   330.0,
+   30.0
+  ],
+  "volume_cm3": 199.6,
+  "fits256": false
+ },
+ {
+  "name": "승강 모터 NEMA17 + 닫힌 고리 드라이버",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   42.4,
+   42.4,
+   68.0
+  ],
+  "volume_cm3": 122.2,
+  "fits256": true
+ },
+ {
+  "name": "축 이음(커플러 5-10)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   19.0,
+   19.0,
+   25.0
+  ],
+  "volume_cm3": 5.1,
+  "fits256": true
+ },
+ {
+  "name": "사다리꼴 나사 T10 리드2",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   10.0,
+   773.0
+  ],
+  "volume_cm3": 60.7,
+  "fits256": false
+ },
+ {
+  "name": "모터 받침",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   44.0,
+   44.0,
+   36.0
+  ],
+  "volume_cm3": 15.7,
+  "fits256": true
+ },
+ {
+  "name": "기둥 머리(나사 베어링 + 덮개)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   86.0,
+   146.0,
+   14.0
+  ],
+  "volume_cm3": 171.5,
+  "fits256": true
+ },
+ {
+  "name": "체인 고정 끝 받침",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   24.0,
+   30.0,
+   10.0
+  ],
+  "volume_cm3": 5.4,
+  "fits256": true
+ },
+ {
+  "name": "보조 바퀴 받침",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   90.0,
+   110.0,
+   10.0
+  ],
+  "volume_cm3": 99.0,
+  "fits256": true
+ },
+ {
+  "name": "뒤 보조 바퀴 125 mm 회전 캐스터",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   142.5,
+   100.0,
+   150.0
+  ],
+  "volume_cm3": 486.9,
+  "fits256": true
+ },
+ {
+  "name": "바닥판(합판 5T)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   152.0,
+   320.0,
+   5.0
+  ],
+  "volume_cm3": 243.2,
+  "fits256": false
+ },
+ {
+  "name": "배터리 36 V(새 인증품) + 묶는 띠",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   90.0,
+   140.0,
+   68.0
+  ],
+  "volume_cm3": 856.8,
+  "fits256": true
+ },
+ {
+  "name": "구동 보드(호버보드 보드)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   40.0,
+   150.0,
+   27.0
+  ],
+  "volume_cm3": 162.0,
+  "fits256": true
+ },
+ {
+  "name": "강압 36→12 V",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   60.0,
+   50.0,
+   35.0
+  ],
+  "volume_cm3": 105.0,
+  "fits256": true
+ },
+ {
+  "name": "퓨즈·충전 역류 차단",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   40.0,
+   40.0,
+   25.0
+  ],
+  "volume_cm3": 40.0,
+  "fits256": true
+ },
+ {
+  "name": "비상 정지 버튼",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   30.0,
+   30.0,
+   16.0
+  ],
+  "volume_cm3": 11.3,
+  "fits256": true
+ },
+ {
+  "name": "몸통 덮개 둘레 앞왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   177.0,
+   165.0
+  ],
+  "volume_cm3": 143.1,
+  "fits256": true
+ },
+ {
+  "name": "몸통 뚜껑 앞왼(자석)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   198.0,
+   11.0
+  ],
+  "volume_cm3": 82.8,
+  "fits256": true
+ },
+ {
+  "name": "몸통 덮개 둘레 앞오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   177.0,
+   165.0
+  ],
+  "volume_cm3": 143.1,
+  "fits256": true
+ },
+ {
+  "name": "몸통 뚜껑 앞오른(자석)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   198.0,
+   11.0
+  ],
+  "volume_cm3": 82.8,
+  "fits256": true
+ },
+ {
+  "name": "몸통 덮개 둘레 뒤왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   198.0,
+   165.0
+  ],
+  "volume_cm3": 158.1,
+  "fits256": true
+ },
+ {
+  "name": "몸통 뚜껑 뒤왼(자석)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   198.0,
+   11.0
+  ],
+  "volume_cm3": 101.5,
+  "fits256": true
+ },
+ {
+  "name": "몸통 덮개 둘레 뒤오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   198.0,
+   165.0
+  ],
+  "volume_cm3": 158.1,
+  "fits256": true
+ },
+ {
+  "name": "몸통 뚜껑 뒤오른(자석)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   164.0,
+   198.0,
+   11.0
+  ],
+  "volume_cm3": 102.8,
+  "fits256": true
+ },
+ {
+  "name": "기둥 덮개 왼(4 토막)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   85.0,
+   52.5,
+   757.0
+  ],
+  "volume_cm3": 242.5,
+  "fits256": false
+ },
+ {
+  "name": "기둥 덮개 오른(4 토막)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   85.0,
+   52.5,
+   757.0
+  ],
+  "volume_cm3": 253.8,
+  "fits256": false
+ },
+ {
+  "name": "레일 블록 MGN12H 1",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   27.0,
+   45.4
+  ],
+  "volume_cm3": 9.2,
+  "fits256": true
+ },
+ {
+  "name": "레일 블록 MGN12H 2",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   27.0,
+   45.4
+  ],
+  "volume_cm3": 9.2,
+  "fits256": true
+ },
+ {
+  "name": "맞춤판(알루미늄 6T)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   6.0,
+   40.0,
+   245.0
+  ],
+  "volume_cm3": 58.8,
+  "fits256": true
+ },
+ {
+  "name": "어깨 막대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   40.0,
+   380.0,
+   20.0
+  ],
+  "volume_cm3": 219.2,
+  "fits256": false
+ },
+ {
+  "name": "등뼈 4040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   40.0,
+   40.0,
+   345.0
+  ],
+  "volume_cm3": 450.2,
+  "fits256": false
+ },
+ {
+  "name": "나사 귀",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   108.0,
+   36.0,
+   12.0
+  ],
+  "volume_cm3": 38.0,
+  "fits256": true
+ },
+ {
+  "name": "나사 너트 T10",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   26.0,
+   26.0,
+   26.0
+  ],
+  "volume_cm3": 2.8,
+  "fits256": true
+ },
+ {
+  "name": "체인 귀",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   83.0,
+   30.0,
+   12.0
+  ],
+  "volume_cm3": 24.8,
+  "fits256": true
+ },
+ {
+  "name": "가슴 덮개(라즈베리파이 5 + DX-M1, 위아래 바람 틈)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   60.0,
+   80.0,
+   105.0
+  ],
+  "volume_cm3": 64.2,
+  "fits256": true
+ },
+ {
+  "name": "라즈베리파이 5 + DX-M1 겹침",
+  "kind": "보유",
+  "tag": "elec",
+  "size": [
+   52.0,
+   56.0,
+   85.0
+  ],
+  "volume_cm3": 247.5,
+  "fits256": true
+ },
+ {
+  "name": "머리 덮개(안에 끄덕임 서보 자리)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   78.0,
+   110.0,
+   57.0
+  ],
+  "volume_cm3": 82.7,
+  "fits256": true
+ },
+ {
+  "name": "등뼈 앞홈 덮개 띠(USB 선을 가림)",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   1.7,
+   8.2,
+   185.0
+  ],
+  "volume_cm3": 2.6,
+  "fits256": true
+ },
+ {
+  "name": "카메라 받침",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   34.0,
+   60.0,
+   12.0
+  ],
+  "volume_cm3": 24.5,
+  "fits256": true
+ },
+ {
+  "name": "D435 카메라",
+  "kind": "보유",
+  "tag": "elec",
+  "size": [
+   34.8,
+   90.0,
+   34.8
+  ],
+  "volume_cm3": 56.3,
+  "fits256": true
+ },
+ {
+  "name": "팔 받침 왼",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   100.5,
+   124.0,
+   30.0
+  ],
+  "volume_cm3": 145.5,
+  "fits256": true
+ },
+ {
+  "name": "팔 받침 오른",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   100.5,
+   124.0,
+   30.0
+  ],
+  "volume_cm3": 145.5,
+  "fits256": true
+ }
+]
