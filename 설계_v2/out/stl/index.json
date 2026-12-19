@@ -1,0 +1,532 @@
+{
+ "fixed_00.stl": {
+  "name": "구동 바퀴 왼(호버보드 6.5인치)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "group": "fixed"
+ },
+ "fixed_01.stl": {
+  "name": "바퀴 축 왼",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "fixed"
+ },
+ "fixed_02.stl": {
+  "name": "축 고정대 위 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_03.stl": {
+  "name": "축 고정대 아래 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_04.stl": {
+  "name": "옆 가로대 3030 왼",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_05.stl": {
+  "name": "기둥 발 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_06.stl": {
+  "name": "충전 접점 코 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_07.stl": {
+  "name": "충전 접점 판 왼(+)",
+  "kind": "구매",
+  "color": [
+   0.95,
+   0.78,
+   0.15
+  ],
+  "group": "fixed"
+ },
+ "fixed_08.stl": {
+  "name": "구동 바퀴 오른(호버보드 6.5인치)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "group": "fixed"
+ },
+ "fixed_09.stl": {
+  "name": "바퀴 축 오른",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "fixed"
+ },
+ "fixed_10.stl": {
+  "name": "축 고정대 위 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_11.stl": {
+  "name": "축 고정대 아래 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_12.stl": {
+  "name": "옆 가로대 3030 오른",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_13.stl": {
+  "name": "기둥 발 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_14.stl": {
+  "name": "충전 접점 코 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_15.stl": {
+  "name": "충전 접점 판 오른(-)",
+  "kind": "구매",
+  "color": [
+   0.95,
+   0.78,
+   0.15
+  ],
+  "group": "fixed"
+ },
+ "fixed_16.stl": {
+  "name": "기둥 밑 가로대 3030",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_17.stl": {
+  "name": "뒤 가로대 3030(위에 얹음)",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_18.stl": {
+  "name": "기둥 4040",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_19.stl": {
+  "name": "레일 MGN12",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "fixed"
+ },
+ "fixed_20.stl": {
+  "name": "승강 모터 NEMA17",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "group": "fixed"
+ },
+ "fixed_21.stl": {
+  "name": "축 이음(커플러 5-10)",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "fixed"
+ },
+ "fixed_22.stl": {
+  "name": "사다리꼴 나사 T10 리드2",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "fixed"
+ },
+ "fixed_23.stl": {
+  "name": "모터 받침",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_24.stl": {
+  "name": "기둥 머리(나사 위 베어링 자리)",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_25.stl": {
+  "name": "버팀대 2020 왼",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_26.stl": {
+  "name": "버팀대 윗발 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_27.stl": {
+  "name": "버팀대 아랫발 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_28.stl": {
+  "name": "버팀대 2020 오른",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "fixed"
+ },
+ "fixed_29.stl": {
+  "name": "버팀대 윗발 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_30.stl": {
+  "name": "버팀대 아랫발 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_31.stl": {
+  "name": "보조 바퀴 받침",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "fixed"
+ },
+ "fixed_32.stl": {
+  "name": "뒤 보조 바퀴 125 mm 회전 캐스터",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "group": "fixed"
+ },
+ "fixed_33.stl": {
+  "name": "짐칸 판(합판 5T)",
+  "kind": "구매",
+  "color": [
+   0.8,
+   0.66,
+   0.45
+  ],
+  "group": "fixed"
+ },
+ "fixed_34.stl": {
+  "name": "배터리",
+  "kind": "구매",
+  "color": [
+   0.15,
+   0.45,
+   0.25
+  ],
+  "group": "fixed"
+ },
+ "fixed_35.stl": {
+  "name": "구동 보드 상자(호버보드 보드)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.3,
+   0.75
+  ],
+  "group": "fixed"
+ },
+ "carriage_00.stl": {
+  "name": "레일 블록 MGN12H 1",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "carriage"
+ },
+ "carriage_01.stl": {
+  "name": "레일 블록 MGN12H 2",
+  "kind": "구매",
+  "color": [
+   0.55,
+   0.57,
+   0.6
+  ],
+  "group": "carriage"
+ },
+ "carriage_02.stl": {
+  "name": "이동판",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "carriage"
+ },
+ "carriage_03.stl": {
+  "name": "나사 너트 T10",
+  "kind": "구매",
+  "color": [
+   0.95,
+   0.78,
+   0.15
+  ],
+  "group": "carriage"
+ },
+ "carriage_04.stl": {
+  "name": "어깨 막대 2040",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "carriage"
+ },
+ "carriage_05.stl": {
+  "name": "카메라 대 2020",
+  "kind": "구매",
+  "color": [
+   0.72,
+   0.74,
+   0.77
+  ],
+  "group": "carriage"
+ },
+ "carriage_06.stl": {
+  "name": "카메라 받침",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "carriage"
+ },
+ "carriage_07.stl": {
+  "name": "D435 카메라",
+  "kind": "보유",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "group": "carriage"
+ },
+ "carriage_08.stl": {
+  "name": "팔 받침 왼",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "carriage"
+ },
+ "carriage_09.stl": {
+  "name": "팔 받침 오른",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "carriage"
+ },
+ "carriage_10.stl": {
+  "name": "컴퓨터 집(위아래 뚫림)",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.45,
+   0.1
+  ],
+  "group": "carriage"
+ },
+ "carriage_11.stl": {
+  "name": "라즈베리파이 5 + DX-M1 겹침",
+  "kind": "보유",
+  "color": [
+   0.15,
+   0.45,
+   0.25
+  ],
+  "group": "carriage"
+ },
+ "carriage_12.stl": {
+  "name": "가슴 바구니",
+  "kind": "출력",
+  "color": [
+   0.95,
+   0.78,
+   0.15
+  ],
+  "group": "carriage"
+ },
+ "dock_00.stl": {
+  "name": "충전대 몸통",
+  "kind": "출력",
+  "color": [
+   0.1,
+   0.3,
+   0.75
+  ],
+  "group": "dock"
+ },
+ "dock_01.stl": {
+  "name": "충전대 스프링 접점 왼 +",
+  "kind": "구매",
+  "color": [
+   0.95,
+   0.78,
+   0.15
+  ],
+  "group": "dock"
+ },
+ "dock_02.stl": {
+  "name": "충전대 스프링 접점 오른 -",
+  "kind": "구매",
+  "color": [
+   0.95,
+   0.78,
+   0.15
+  ],
+  "group": "dock"
+ },
+ "dock_03.stl": {
+  "name": "충전대 위치 표지(카메라가 보는 무늬)",
+  "kind": "출력",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "group": "dock"
+ }
+}

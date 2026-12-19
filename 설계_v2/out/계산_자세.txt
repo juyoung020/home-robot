@@ -1,0 +1,6 @@
+주행(내림·접음) h 195.0 {'shoulder_lift': -1.74, 'elbow_flex': 1.0, 'wrist_flex': -1.65, 'gripper': 0.0} 손끝 x(축 기준) -121 z 530 접근방향 [-0.73  0.68]
+바닥 줍기(내림) h 195.0 {'shoulder_lift': 1.59, 'elbow_flex': -0.54, 'wrist_flex': 0.17, 'gripper': 0.6} 손끝 x(축 기준) 240 z 15 접근방향 [ 0.34 -0.94]
+식탁 잡기(올림) h 745.0 {'shoulder_lift': 0.08, 'elbow_flex': 0.29, 'wrist_flex': 0.5, 'gripper': 0.6} 손끝 x(축 기준) 270 z 800 접근방향 [ 0.64 -0.77]
+맨 위·양팔 뻗음 h 825.0 {'shoulder_lift': 0.0, 'elbow_flex': 0.0, 'wrist_flex': 0.0, 'gripper': 0.6} 손끝 x(축 기준) 331 z 1051 접근방향 [1. 0.]
+맨 위·뻗음·0.5 kg 씩 h 825.0 {'shoulder_lift': 0.0, 'elbow_flex': 0.0, 'wrist_flex': 0.0, 'gripper': 0.6} 손끝 x(축 기준) 331 z 1051 접근방향 [1. 0.]
+풀이 오차 3.2598970998350725e-13 2.9321308150008373e-13
