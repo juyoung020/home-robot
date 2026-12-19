@@ -32,7 +32,7 @@
 조사 문서에 나오는 `ref/` 는 남이 만든 자료라 저장소에 넣지 않았습니다.
 
 ## 출처
-- 로봇팔: [SO-ARM100 / SO-101](https://github.com/TheRobotStudio/SO-ARM100) (Apache-2.0). v1~v4 의 그림과 조립 STEP 에 이 팔의 모양이 들어 있습니다.
+- 로봇팔: [SO-ARM100 / SO-101](https://github.com/TheRobotStudio/SO-ARM100) (Apache-2.0). v1~v5 의 그림과 조립 STEP 에 이 팔의 모양이 들어 있습니다.
 - 설계, 계산, 검토에 AI 에이전트를 함께 썼습니다.
 
 ## 라이선스
