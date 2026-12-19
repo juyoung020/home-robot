@@ -1,0 +1,10 @@
+from swlib import *
+close_all()
+p = os.path.join(HERE, '하체', '시소_축판.SLDPRT')
+m = sw.OpenDoc6(p, 1, 1, '', I(), I())
+print('before', [round(x, 2) for x in m.MaterialPropertyValues])
+m.MaterialPropertyValues = VARIANT(pythoncom.VT_ARRAY | pythoncom.VT_R8, [0.78, 0.80, 0.83, 1.0, 1.0, 0.5, 0.4, 0.0, 0.0])
+print('after', [round(x, 2) for x in m.MaterialPropertyValues])
+call(m, 'GraphicsRedraw2'); m.ShowNamedView2('*등각 보기', 7); call(m, 'ViewZoomtofit2')
+print(m.Extension.SaveAs3(os.path.join(HERE, '그림', '_t.png'), 0, 1, NIL, NIL, I(), I()))
+sw.CloseDoc('시소_축판.SLDPRT')

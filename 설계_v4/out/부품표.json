@@ -1,0 +1,2030 @@
+[
+ {
+  "name": "뒤 가로대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   300.0,
+   40.0
+  ],
+  "mass_kg": 0.252,
+  "volume_cm3": 173.0,
+  "fits_printer": null
+ },
+ {
+  "name": "가운데 가로대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   300.0,
+   40.0
+  ],
+  "mass_kg": 0.252,
+  "volume_cm3": 173.0,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 뒤 가로대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   150.0,
+   40.0
+  ],
+  "mass_kg": 0.126,
+  "volume_cm3": 86.5,
+  "fits_printer": null
+ },
+ {
+  "name": "앞 가로대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   202.0,
+   40.0
+  ],
+  "mass_kg": 0.17,
+  "volume_cm3": 116.5,
+  "fits_printer": null
+ },
+ {
+  "name": "옆 세로대 2040 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   130.0,
+   20.0,
+   40.0
+  ],
+  "mass_kg": 0.109,
+  "volume_cm3": 75.0,
+  "fits_printer": null
+ },
+ {
+  "name": "앞 세로대 2040 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   256.0,
+   20.0,
+   40.0
+  ],
+  "mass_kg": 0.215,
+  "volume_cm3": 147.7,
+  "fits_printer": null
+ },
+ {
+  "name": "옆 세로대 2040 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   130.0,
+   20.0,
+   40.0
+  ],
+  "mass_kg": 0.109,
+  "volume_cm3": 75.0,
+  "fits_printer": null
+ },
+ {
+  "name": "앞 세로대 2040 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   256.0,
+   20.0,
+   40.0
+  ],
+  "mass_kg": 0.215,
+  "volume_cm3": 147.7,
+  "fits_printer": null
+ },
+ {
+  "name": "바닥판(알루미늄 3T, 레이저 재단)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   446.0,
+   300.0,
+   3.0
+  ],
+  "mass_kg": 0.864,
+  "volume_cm3": 320.1,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 안쪽 판(알루미늄 4T) 왼",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   220.0,
+   4.0,
+   171.0
+  ],
+  "mass_kg": 0.385,
+  "volume_cm3": 142.4,
+  "fits_printer": null
+ },
+ {
+  "name": "구동 기어 모터 24 V(지름 42 유성 감속 1/100 + 엔코더) 왼",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   44.5,
+   135.0,
+   44.5
+  ],
+  "mass_kg": 0.75,
+  "volume_cm3": 196.4,
+  "fits_printer": null
+ },
+ {
+  "name": "모터 축(지름 8) 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   8.0,
+   22.0,
+   8.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 1.1,
+  "fits_printer": null
+ },
+ {
+  "name": "안쪽 허브(플랜지 커플링 8) 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   32.0,
+   15.0,
+   32.0
+  ],
+  "mass_kg": 0.04,
+  "volume_cm3": 4.1,
+  "fits_printer": null
+ },
+ {
+  "name": "구동 바퀴 지름 200 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   200.0,
+   40.0,
+   200.0
+  ],
+  "mass_kg": 0.55,
+  "volume_cm3": 1248.6,
+  "fits_printer": null
+ },
+ {
+  "name": "바깥 허브(플랜지 커플링 10 + 지름 10 축) 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   32.0,
+   23.0,
+   32.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 5.5,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 바깥 판(알루미늄 6T) 왼",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   220.0,
+   6.0,
+   151.0
+  ],
+  "mass_kg": 0.443,
+  "volume_cm3": 164.0,
+  "fits_printer": null
+ },
+ {
+  "name": "바깥 베어링 6900ZZ 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   22.0,
+   6.0,
+   22.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 1.8,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 안쪽 판(알루미늄 4T) 오른",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   220.0,
+   4.0,
+   171.0
+  ],
+  "mass_kg": 0.385,
+  "volume_cm3": 142.4,
+  "fits_printer": null
+ },
+ {
+  "name": "구동 기어 모터 24 V(지름 42 유성 감속 1/100 + 엔코더) 오른",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   44.5,
+   135.0,
+   44.5
+  ],
+  "mass_kg": 0.75,
+  "volume_cm3": 196.4,
+  "fits_printer": null
+ },
+ {
+  "name": "모터 축(지름 8) 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   8.0,
+   22.0,
+   8.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 1.1,
+  "fits_printer": null
+ },
+ {
+  "name": "안쪽 허브(플랜지 커플링 8) 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   32.0,
+   15.0,
+   32.0
+  ],
+  "mass_kg": 0.04,
+  "volume_cm3": 4.1,
+  "fits_printer": null
+ },
+ {
+  "name": "구동 바퀴 지름 200 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   200.0,
+   40.0,
+   200.0
+  ],
+  "mass_kg": 0.55,
+  "volume_cm3": 1248.6,
+  "fits_printer": null
+ },
+ {
+  "name": "바깥 허브(플랜지 커플링 10 + 지름 10 축) 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   32.0,
+   23.0,
+   32.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 5.5,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 바깥 판(알루미늄 6T) 오른",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   220.0,
+   6.0,
+   151.0
+  ],
+  "mass_kg": 0.443,
+  "volume_cm3": 164.0,
+  "fits_printer": null
+ },
+ {
+  "name": "바깥 베어링 6900ZZ 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   22.0,
+   6.0,
+   22.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 1.8,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   48.0,
+   10.0
+  ],
+  "mass_kg": 0.006,
+  "volume_cm3": 2.2,
+  "fits_printer": null
+ },
+ {
+  "name": "배터리 받침대 2020",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   300.0,
+   20.0
+  ],
+  "mass_kg": 0.141,
+  "volume_cm3": 75.4,
+  "fits_printer": null
+ },
+ {
+  "name": "배터리 받침대 2020",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   300.0,
+   20.0
+  ],
+  "mass_kg": 0.141,
+  "volume_cm3": 75.4,
+  "fits_printer": null
+ },
+ {
+  "name": "상판 받침대 2020",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   300.0,
+   20.0
+  ],
+  "mass_kg": 0.141,
+  "volume_cm3": 75.4,
+  "fits_printer": null
+ },
+ {
+  "name": "상판 받침대 2020",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   300.0,
+   20.0
+  ],
+  "mass_kg": 0.141,
+  "volume_cm3": 75.4,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 2040 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   40.0,
+   20.0,
+   820.0
+  ],
+  "mass_kg": 0.689,
+  "volume_cm3": 473.0,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 발판(알루미늄 6T) 왼",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   154.0,
+   6.0,
+   266.0
+  ],
+  "mass_kg": 0.417,
+  "volume_cm3": 154.4,
+  "fits_printer": null
+ },
+ {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   18.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   18.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "레일 MGN12 800 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   8.0,
+   12.0,
+   800.0
+  ],
+  "mass_kg": 0.603,
+  "volume_cm3": 76.8,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 2040 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   40.0,
+   20.0,
+   820.0
+  ],
+  "mass_kg": 0.689,
+  "volume_cm3": 473.0,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 발판(알루미늄 6T) 오른",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   154.0,
+   6.0,
+   266.0
+  ],
+  "mass_kg": 0.417,
+  "volume_cm3": 154.4,
+  "fits_printer": null
+ },
+ {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   18.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   18.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "레일 MGN12 800 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   8.0,
+   12.0,
+   800.0
+  ],
+  "mass_kg": 0.603,
+  "volume_cm3": 76.8,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 뒤판(알루미늄 2T)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   2.0,
+   150.0,
+   820.0
+  ],
+  "mass_kg": 0.658,
+  "volume_cm3": 243.6,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 머리판(알루미늄 4T)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   39.0,
+   150.0,
+   4.0
+  ],
+  "mass_kg": 0.062,
+  "volume_cm3": 22.9,
+  "fits_printer": null
+ },
+ {
+  "name": "승강 모터 판(알루미늄 4T)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   38.0,
+   110.0,
+   4.0
+  ],
+  "mass_kg": 0.041,
+  "volume_cm3": 15.1,
+  "fits_printer": null
+ },
+ {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   18.0,
+   20.0,
+   20.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   18.0,
+   20.0,
+   20.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "나사 받침 판(알루미늄 4T)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   38.0,
+   110.0,
+   4.0
+  ],
+  "mass_kg": 0.044,
+  "volume_cm3": 16.3,
+  "fits_printer": null
+ },
+ {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   18.0,
+   20.0,
+   20.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   18.0,
+   20.0,
+   20.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "승강 모터 MKS SERVO42D(NEMA17 + 구동 보드)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   42.3,
+   42.3,
+   78.0
+  ],
+  "mass_kg": 0.42,
+  "volume_cm3": 107.7,
+  "fits_printer": null
+ },
+ {
+  "name": "축 이음(커플러 5-10)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   19.0,
+   19.0,
+   25.0
+  ],
+  "mass_kg": 0.03,
+  "volume_cm3": 5.9,
+  "fits_printer": null
+ },
+ {
+  "name": "아래 베어링 KFL000(무게 받음)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   34.0,
+   60.0,
+   15.5
+  ],
+  "mass_kg": 0.07,
+  "volume_cm3": 16.2,
+  "fits_printer": null
+ },
+ {
+  "name": "축 고정 칼라(내경 10)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   10.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 2.4,
+  "fits_printer": null
+ },
+ {
+  "name": "사다리꼴 나사 T10 리드 2 (750 을 737 로 자름)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   10.0,
+   10.0,
+   737.0
+  ],
+  "mass_kg": 0.39,
+  "volume_cm3": 57.9,
+  "fits_printer": null
+ },
+ {
+  "name": "위 베어링 KFL000",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   34.0,
+   60.0,
+   15.5
+  ],
+  "mass_kg": 0.07,
+  "volume_cm3": 16.2,
+  "fits_printer": null
+ },
+ {
+  "name": "시소 막대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   280.0,
+   40.0
+  ],
+  "mass_kg": 0.235,
+  "volume_cm3": 161.5,
+  "fits_printer": null
+ },
+ {
+  "name": "시소 축 사이 끼움 고리 6",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   6.0,
+   18.0,
+   18.0
+  ],
+  "mass_kg": 0.008,
+  "volume_cm3": 1.2,
+  "fits_printer": null
+ },
+ {
+  "name": "시소 축 머리 와셔",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   2.0,
+   18.0,
+   18.0
+  ],
+  "mass_kg": 0.003,
+  "volume_cm3": 0.4,
+  "fits_printer": null
+ },
+ {
+  "name": "시소 멈춤 판(알루미늄 3T)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   48.0,
+   152.0,
+   3.0
+  ],
+  "mass_kg": 0.059,
+  "volume_cm3": 21.9,
+  "fits_printer": null
+ },
+ {
+  "name": "멈춤 판 받침 고리 2.7",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   12.0,
+   12.0,
+   2.7
+  ],
+  "mass_kg": 0.003,
+  "volume_cm3": 0.2,
+  "fits_printer": null
+ },
+ {
+  "name": "앞바퀴 축 판(알루미늄 8T) 왼",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   44.0,
+   8.0,
+   40.0
+  ],
+  "mass_kg": 0.036,
+  "volume_cm3": 13.5,
+  "fits_printer": null
+ },
+ {
+  "name": "앞바퀴 축(어깨 볼트 지름 12, 나사 M10) 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   18.0,
+   55.0,
+   18.0
+  ],
+  "mass_kg": 0.05,
+  "volume_cm3": 6.8,
+  "fits_printer": null
+ },
+ {
+  "name": "앞 옴니휠 지름 100 왼",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   100.0,
+   39.4,
+   100.0
+  ],
+  "mass_kg": 0.35,
+  "volume_cm3": 305.0,
+  "fits_printer": null
+ },
+ {
+  "name": "충전 접점 받침 왼",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   50.0,
+   40.0,
+   5.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 8.0,
+  "fits_printer": true
+ },
+ {
+  "name": "충전 접점 판(황동 1.5T) 왼(+)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   42.0,
+   32.0,
+   1.5
+  ],
+  "mass_kg": 0.017,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "멈춤 판 받침 고리 2.7",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   12.0,
+   12.0,
+   2.7
+  ],
+  "mass_kg": 0.003,
+  "volume_cm3": 0.2,
+  "fits_printer": null
+ },
+ {
+  "name": "앞바퀴 축 판(알루미늄 8T) 오른",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   44.0,
+   8.0,
+   40.0
+  ],
+  "mass_kg": 0.036,
+  "volume_cm3": 13.5,
+  "fits_printer": null
+ },
+ {
+  "name": "앞바퀴 축(어깨 볼트 지름 12, 나사 M10) 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   18.0,
+   55.0,
+   18.0
+  ],
+  "mass_kg": 0.05,
+  "volume_cm3": 6.8,
+  "fits_printer": null
+ },
+ {
+  "name": "앞 옴니휠 지름 100 오른",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   100.0,
+   39.4,
+   100.0
+  ],
+  "mass_kg": 0.35,
+  "volume_cm3": 305.0,
+  "fits_printer": null
+ },
+ {
+  "name": "충전 접점 받침 오른",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   50.0,
+   40.0,
+   5.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 8.0,
+  "fits_printer": true
+ },
+ {
+  "name": "충전 접점 판(황동 1.5T) 오른(-)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   42.0,
+   32.0,
+   1.5
+  ],
+  "mass_kg": 0.017,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "전기 부품 판",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   152.0,
+   144.0,
+   3.0
+  ],
+  "mass_kg": 0.081,
+  "volume_cm3": 65.7,
+  "fits_printer": true
+ },
+ {
+  "name": "구동 모터 드라이버 2채널(MDD10A)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   84.0,
+   62.0,
+   25.0
+  ],
+  "mass_kg": 0.1,
+  "volume_cm3": 130.2,
+  "fits_printer": null
+ },
+ {
+  "name": "바퀴 제어 보드(엔코더 읽기, USB)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   52.0,
+   22.0,
+   10.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 11.4,
+  "fits_printer": null
+ },
+ {
+  "name": "전원 릴레이 40 A(비상 정지가 끊음)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "mass_kg": 0.05,
+  "volume_cm3": 27.0,
+  "fits_printer": null
+ },
+ {
+  "name": "퓨즈 30 A",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   30.0,
+   30.0,
+   20.0
+  ],
+  "mass_kg": 0.03,
+  "volume_cm3": 18.0,
+  "fits_printer": null
+ },
+ {
+  "name": "이상 다이오드(충전 역류 막음)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   50.0,
+   28.0,
+   12.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 16.8,
+  "fits_printer": null
+ },
+ {
+  "name": "배터리 25.6 V 10 Ah 리튬인산철(BMS 내장, KC)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   105.0,
+   180.0,
+   77.0
+  ],
+  "mass_kg": 2.54,
+  "volume_cm3": 1455.3,
+  "fits_printer": null
+ },
+ {
+  "name": "배터리 누름 띠(벨크로)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   24.0,
+   186.0,
+   79.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 20.0,
+  "fits_printer": null
+ },
+ {
+  "name": "리미트 스위치 아래",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   20.0,
+   10.0,
+   26.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 5.2,
+  "fits_printer": null
+ },
+ {
+  "name": "리미트 스위치 위",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   20.0,
+   10.0,
+   22.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 4.4,
+  "fits_printer": null
+ },
+ {
+  "name": "몸통 덮개 뒤 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   194.0,
+   212.0,
+   182.0
+  ],
+  "mass_kg": 0.214,
+  "volume_cm3": 173.0,
+  "fits_printer": true
+ },
+ {
+  "name": "몸통 덮개 뒤 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   194.0,
+   212.0,
+   182.0
+  ],
+  "mass_kg": 0.214,
+  "volume_cm3": 173.0,
+  "fits_printer": true
+ },
+ {
+  "name": "몸통 덮개 앞 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   176.0,
+   98.0,
+   182.0
+  ],
+  "mass_kg": 0.142,
+  "volume_cm3": 114.4,
+  "fits_printer": true
+ },
+ {
+  "name": "몸통 덮개 앞 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   176.0,
+   98.0,
+   182.0
+  ],
+  "mass_kg": 0.142,
+  "volume_cm3": 114.4,
+  "fits_printer": true
+ },
+ {
+  "name": "상판 뒤 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   191.3,
+   209.3,
+   3.0
+  ],
+  "mass_kg": 0.149,
+  "volume_cm3": 119.8,
+  "fits_printer": true
+ },
+ {
+  "name": "상판 뒤 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   191.3,
+   209.3,
+   3.0
+  ],
+  "mass_kg": 0.149,
+  "volume_cm3": 119.8,
+  "fits_printer": true
+ },
+ {
+  "name": "상판 앞 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   173.3,
+   209.3,
+   3.0
+  ],
+  "mass_kg": 0.09,
+  "volume_cm3": 72.8,
+  "fits_printer": true
+ },
+ {
+  "name": "상판 앞 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   173.3,
+   209.3,
+   3.0
+  ],
+  "mass_kg": 0.09,
+  "volume_cm3": 72.8,
+  "fits_printer": true
+ },
+ {
+  "name": "앞코 덮개 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   158.0,
+   212.0,
+   172.0
+  ],
+  "mass_kg": 0.251,
+  "volume_cm3": 202.4,
+  "fits_printer": true
+ },
+ {
+  "name": "앞코 덮개 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   158.0,
+   212.0,
+   172.0
+  ],
+  "mass_kg": 0.251,
+  "volume_cm3": 202.4,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 옆 덮개 1 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   116.5,
+   57.0,
+   217.0
+  ],
+  "mass_kg": 0.141,
+  "volume_cm3": 113.8,
+  "fits_printer": true
+ },
+ {
+  "name": "솔 띠(가운데 틈 가림) 1 왼",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   3.0,
+   6.6,
+   217.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 4.3,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 앞 가림판 1 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   28.5,
+   50.0,
+   217.0
+  ],
+  "mass_kg": 0.061,
+  "volume_cm3": 49.1,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 옆 덮개 1 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   116.5,
+   57.0,
+   217.0
+  ],
+  "mass_kg": 0.141,
+  "volume_cm3": 113.8,
+  "fits_printer": true
+ },
+ {
+  "name": "솔 띠(가운데 틈 가림) 1 오른",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   3.0,
+   6.6,
+   217.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 4.3,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 앞 가림판 1 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   28.5,
+   50.0,
+   217.0
+  ],
+  "mass_kg": 0.061,
+  "volume_cm3": 49.1,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 옆 덮개 2 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   116.5,
+   57.0,
+   215.0
+  ],
+  "mass_kg": 0.14,
+  "volume_cm3": 112.8,
+  "fits_printer": true
+ },
+ {
+  "name": "솔 띠(가운데 틈 가림) 2 왼",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   3.0,
+   6.6,
+   215.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 4.3,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 앞 가림판 2 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   28.5,
+   50.0,
+   215.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 48.6,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 옆 덮개 2 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   116.5,
+   57.0,
+   215.0
+  ],
+  "mass_kg": 0.143,
+  "volume_cm3": 115.4,
+  "fits_printer": true
+ },
+ {
+  "name": "솔 띠(가운데 틈 가림) 2 오른",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   3.0,
+   6.6,
+   215.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 4.3,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 앞 가림판 2 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   28.5,
+   50.0,
+   215.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 48.6,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 옆 덮개 3 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   116.5,
+   57.0,
+   214.0
+  ],
+  "mass_kg": 0.139,
+  "volume_cm3": 112.2,
+  "fits_printer": true
+ },
+ {
+  "name": "솔 띠(가운데 틈 가림) 3 왼",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   3.0,
+   6.6,
+   214.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 4.2,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 앞 가림판 3 왼",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   28.5,
+   50.0,
+   214.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 48.4,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 옆 덮개 3 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   116.5,
+   57.0,
+   214.0
+  ],
+  "mass_kg": 0.139,
+  "volume_cm3": 112.2,
+  "fits_printer": true
+ },
+ {
+  "name": "솔 띠(가운데 틈 가림) 3 오른",
+  "kind": "구매",
+  "tag": "cover",
+  "size": [
+   3.0,
+   6.6,
+   214.0
+  ],
+  "mass_kg": 0.01,
+  "volume_cm3": 4.2,
+  "fits_printer": null
+ },
+ {
+  "name": "기둥 앞 가림판 3 오른",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   28.5,
+   50.0,
+   214.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 48.4,
+  "fits_printer": true
+ },
+ {
+  "name": "기둥 머리 덮개",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   106.0,
+   224.0,
+   36.0
+  ],
+  "mass_kg": 0.15,
+  "volume_cm3": 120.9,
+  "fits_printer": true
+ },
+ {
+  "name": "비상 정지 버튼(지름 22, 패널 밑 44)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   40.0,
+   40.0,
+   68.0
+  ],
+  "mass_kg": 0.095,
+  "volume_cm3": 46.9,
+  "fits_printer": null
+ },
+ {
+  "name": "이동판(알루미늄 5T, 레이저 재단)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   5.0,
+   218.0,
+   333.0
+  ],
+  "mass_kg": 0.534,
+  "volume_cm3": 197.7,
+  "fits_printer": null
+ },
+ {
+  "name": "어깨 막대 2040",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   40.0,
+   420.0,
+   20.0
+  ],
+  "mass_kg": 0.353,
+  "volume_cm3": 242.3,
+  "fits_printer": null
+ },
+ {
+  "name": "어깨 막대 밑 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   18.0,
+   20.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "어깨 막대 밑 이음쇠",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   18.0,
+   20.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 2.0,
+  "fits_printer": null
+ },
+ {
+  "name": "목 기둥 2020",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   20.0,
+   20.0,
+   240.0
+  ],
+  "mass_kg": 0.113,
+  "volume_cm3": 60.3,
+  "fits_printer": null
+ },
+ {
+  "name": "레일 블록 MGN12H 왼1",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   11.0,
+   27.0,
+   45.4
+  ],
+  "mass_kg": 0.054,
+  "volume_cm3": 10.2,
+  "fits_printer": null
+ },
+ {
+  "name": "레일 블록 MGN12H 왼2",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   11.0,
+   27.0,
+   45.4
+  ],
+  "mass_kg": 0.054,
+  "volume_cm3": 10.2,
+  "fits_printer": null
+ },
+ {
+  "name": "레일 블록 MGN12H 오른1",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   11.0,
+   27.0,
+   45.4
+  ],
+  "mass_kg": 0.054,
+  "volume_cm3": 10.2,
+  "fits_printer": null
+ },
+ {
+  "name": "레일 블록 MGN12H 오른2",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   11.0,
+   27.0,
+   45.4
+  ],
+  "mass_kg": 0.054,
+  "volume_cm3": 10.2,
+  "fits_printer": null
+ },
+ {
+  "name": "너트 받침(알루미늄, 틈을 지나는 목은 폭 8)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   45.0,
+   60.0,
+   20.0
+  ],
+  "mass_kg": 0.044,
+  "volume_cm3": 16.3,
+  "fits_printer": null
+ },
+ {
+  "name": "나사 너트 T10(황동)",
+  "kind": "구매",
+  "tag": "frame",
+  "size": [
+   28.0,
+   28.0,
+   24.0
+  ],
+  "mass_kg": 0.06,
+  "volume_cm3": 4.6,
+  "fits_printer": null
+ },
+ {
+  "name": "체인 팔(체인 끝을 뒷면에 나사로 묾)",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   52.0,
+   24.0,
+   56.0
+  ],
+  "mass_kg": 0.024,
+  "volume_cm3": 19.0,
+  "fits_printer": true
+ },
+ {
+  "name": "스위치 누름 막대(알루미늄 각재 12 x 18)",
+  "kind": "가공",
+  "tag": "frame",
+  "size": [
+   36.0,
+   12.0,
+   18.0
+  ],
+  "mass_kg": 0.021,
+  "volume_cm3": 7.8,
+  "fits_printer": null
+ },
+ {
+  "name": "팔 받침 왼",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   100.5,
+   124.0,
+   30.0
+  ],
+  "mass_kg": 0.18,
+  "volume_cm3": 145.5,
+  "fits_printer": true
+ },
+ {
+  "name": "팔 받침 오른",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   100.5,
+   124.0,
+   30.0
+  ],
+  "mass_kg": 0.18,
+  "volume_cm3": 145.5,
+  "fits_printer": true
+ },
+ {
+  "name": "가슴 통(뒤는 이동판에, 밑은 어깨 막대에)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   81.6,
+   132.0,
+   160.0
+  ],
+  "mass_kg": 0.181,
+  "volume_cm3": 146.2,
+  "fits_printer": true
+ },
+ {
+  "name": "가슴 앞 뚜껑(나사 2개)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   2.4,
+   132.0,
+   160.0
+  ],
+  "mass_kg": 0.063,
+  "volume_cm3": 50.7,
+  "fits_printer": true
+ },
+ {
+  "name": "라즈베리파이 5 + DX-M1(겹침, 세움)",
+  "kind": "보유",
+  "tag": "elec",
+  "size": [
+   56.0,
+   35.0,
+   85.0
+  ],
+  "mass_kg": 0.2,
+  "volume_cm3": 166.6,
+  "fits_printer": null
+ },
+ {
+  "name": "강압 24→12 V 20 A(서보용)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   74.0,
+   32.0,
+   74.0
+  ],
+  "mass_kg": 0.2,
+  "volume_cm3": 175.2,
+  "fits_printer": null
+ },
+ {
+  "name": "강압 24→5 V 5 A(컴퓨터용)",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   46.0,
+   27.0,
+   14.0
+  ],
+  "mass_kg": 0.03,
+  "volume_cm3": 17.4,
+  "fits_printer": null
+ },
+ {
+  "name": "서보 보드 왼 팔",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   42.0,
+   10.6,
+   33.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 14.7,
+  "fits_printer": null
+ },
+ {
+  "name": "서보 보드 오른 팔",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   42.0,
+   10.6,
+   33.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 14.7,
+  "fits_printer": null
+ },
+ {
+  "name": "팬 40 mm",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   40.0,
+   40.0,
+   10.0
+  ],
+  "mass_kg": 0.02,
+  "volume_cm3": 16.0,
+  "fits_printer": null
+ },
+ {
+  "name": "머리 받침(목 기둥 끝을 물고 카메라를 받침)",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   78.0,
+   108.0,
+   63.0
+  ],
+  "mass_kg": 0.059,
+  "volume_cm3": 47.6,
+  "fits_printer": true
+ },
+ {
+  "name": "목 덮개(카메라 선을 감춤)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   16.4,
+   28.0,
+   84.0
+  ],
+  "mass_kg": 0.014,
+  "volume_cm3": 11.1,
+  "fits_printer": true
+ },
+ {
+  "name": "끄덕임 서보 STS3215",
+  "kind": "구매",
+  "tag": "elec",
+  "size": [
+   45.2,
+   38.5,
+   24.7
+  ],
+  "mass_kg": 0.055,
+  "volume_cm3": 37.8,
+  "fits_printer": null
+ },
+ {
+  "name": "머리 덮개(챙)",
+  "kind": "출력",
+  "tag": "cover",
+  "size": [
+   72.0,
+   184.0,
+   39.4
+  ],
+  "mass_kg": 0.073,
+  "volume_cm3": 58.9,
+  "fits_printer": true
+ },
+ {
+  "name": "D435 카메라",
+  "kind": "보유",
+  "tag": "elec",
+  "size": [
+   26.0,
+   90.0,
+   25.0
+  ],
+  "mass_kg": 0.072,
+  "volume_cm3": 57.5,
+  "fits_printer": null
+ },
+ {
+  "name": "카메라 요람(뒤 M3 2개로 카메라를 물고 서보 혼에 물림)",
+  "kind": "출력",
+  "tag": "frame",
+  "size": [
+   21.0,
+   102.0,
+   25.0
+  ],
+  "mass_kg": 0.013,
+  "volume_cm3": 10.2,
+  "fits_printer": true
+ },
+ {
+  "name": "충전대 바닥 띠 왼",
+  "kind": "출력",
+  "tag": "dock",
+  "size": [
+   220.0,
+   136.0,
+   22.0
+  ],
+  "mass_kg": 0.604,
+  "volume_cm3": 487.1,
+  "fits_printer": true
+ },
+ {
+  "name": "충전 스프링 핀 왼(+)",
+  "kind": "구매",
+  "tag": "dock",
+  "size": [
+   6.0,
+   6.0,
+   17.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 0.5,
+  "fits_printer": null
+ },
+ {
+  "name": "충전대 바닥 띠 오른",
+  "kind": "출력",
+  "tag": "dock",
+  "size": [
+   220.0,
+   136.0,
+   22.0
+  ],
+  "mass_kg": 0.604,
+  "volume_cm3": 487.1,
+  "fits_printer": true
+ },
+ {
+  "name": "충전 스프링 핀 오른(-)",
+  "kind": "구매",
+  "tag": "dock",
+  "size": [
+   6.0,
+   6.0,
+   17.0
+  ],
+  "mass_kg": 0.005,
+  "volume_cm3": 0.5,
+  "fits_printer": null
+ },
+ {
+  "name": "충전대 뒷벽(속에 릴레이·리드 스위치, 앞에 표지)",
+  "kind": "출력",
+  "tag": "dock",
+  "size": [
+   30.0,
+   254.0,
+   170.0
+  ],
+  "mass_kg": 0.245,
+  "volume_cm3": 197.3,
+  "fits_printer": true
+ },
+ {
+  "name": "충전대 뒤 뚜껑",
+  "kind": "출력",
+  "tag": "dock",
+  "size": [
+   3.0,
+   248.0,
+   164.0
+  ],
+  "mass_kg": 0.151,
+  "volume_cm3": 122.0,
+  "fits_printer": true
+ },
+ {
+  "name": "충전대 릴레이 보드",
+  "kind": "구매",
+  "tag": "dock",
+  "size": [
+   18.0,
+   60.0,
+   40.0
+  ],
+  "mass_kg": 0.04,
+  "volume_cm3": 43.2,
+  "fits_printer": null
+ },
+ {
+  "name": "리드 스위치(로봇 앞코의 자석을 느낌)",
+  "kind": "구매",
+  "tag": "dock",
+  "size": [
+   4.0,
+   20.0,
+   6.0
+  ],
+  "mass_kg": 0.002,
+  "volume_cm3": 0.5,
+  "fits_printer": null
+ },
+ {
+  "name": "표지(ArUco 80 mm)",
+  "kind": "출력",
+  "tag": "dock",
+  "size": [
+   1.0,
+   80.0,
+   80.0
+  ],
+  "mass_kg": 0.002,
+  "volume_cm3": 6.4,
+  "fits_printer": true
+ },
+ {
+  "name": "바구니(기성품 예시 248 x 390 x 150)",
+  "kind": "구매",
+  "tag": "acc",
+  "size": [
+   248.0,
+   390.0,
+   152.0
+  ],
+  "mass_kg": 0.35,
+  "volume_cm3": 839.9,
+  "fits_printer": null
+ }
+]

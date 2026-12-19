@@ -1,0 +1,5454 @@
+{
+ "fixed_000.stl": {
+  "name": "뒤 가로대 2040",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.252
+ },
+ "fixed_001.stl": {
+  "name": "가운데 가로대 2040",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.252
+ },
+ "fixed_002.stl": {
+  "name": "기둥 뒤 가로대 2040",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.126
+ },
+ "fixed_003.stl": {
+  "name": "앞 가로대 2040",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.1697
+ },
+ "fixed_004.stl": {
+  "name": "옆 세로대 2040 왼",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.1092
+ },
+ "fixed_005.stl": {
+  "name": "앞 세로대 2040 왼",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.215
+ },
+ "fixed_006.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_007.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_008.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_009.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_010.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_011.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_012.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_013.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_014.stl": {
+  "name": "옆 세로대 2040 오른",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.1092
+ },
+ "fixed_015.stl": {
+  "name": "앞 세로대 2040 오른",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.215
+ },
+ "fixed_016.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_017.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_018.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_019.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_020.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_021.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_022.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_023.stl": {
+  "name": "뼈대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0059
+ },
+ "fixed_024.stl": {
+  "name": "바닥판(알루미늄 3T, 레이저 재단)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.8642
+ },
+ "fixed_025.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_026.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_027.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_028.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_029.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_030.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_031.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_032.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_033.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_034.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_035.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_036.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_037.stl": {
+  "name": "바닥판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_038.stl": {
+  "name": "바퀴 안쪽 판(알루미늄 4T) 왼",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.3846
+ },
+ "fixed_039.stl": {
+  "name": "안쪽 판-가운데 가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_040.stl": {
+  "name": "안쪽 판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_041.stl": {
+  "name": "안쪽 판-가운데 가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_042.stl": {
+  "name": "안쪽 판-뒤 가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_043.stl": {
+  "name": "안쪽 판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_044.stl": {
+  "name": "구동 기어 모터 24 V(지름 42 유성 감속 1/100 + 엔코더) 왼",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.75
+ },
+ "fixed_045.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_046.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_047.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_048.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_049.stl": {
+  "name": "모터 축(지름 8) 왼",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.01
+ },
+ "fixed_050.stl": {
+  "name": "안쪽 허브(플랜지 커플링 8) 왼",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.04
+ },
+ "fixed_051.stl": {
+  "name": "구동 바퀴 지름 200 왼",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.1,
+   0.11
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.55
+ },
+ "fixed_052.stl": {
+  "name": "바깥 허브(플랜지 커플링 10 + 지름 10 축) 왼",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.06
+ },
+ "fixed_053.stl": {
+  "name": "바퀴 바깥 판(알루미늄 6T) 왼",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.4428
+ },
+ "fixed_054.stl": {
+  "name": "바깥 베어링 6900ZZ 왼",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.01
+ },
+ "fixed_055.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_056.stl": {
+  "name": "버팀 기둥·뒤 가로대 볼트 M5x70(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.012
+ },
+ "fixed_057.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_058.stl": {
+  "name": "버팀 기둥 볼트 M6(접시머리, 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0155
+ },
+ "fixed_059.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_060.stl": {
+  "name": "버팀 기둥 볼트 M6(접시머리, 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0155
+ },
+ "fixed_061.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_062.stl": {
+  "name": "버팀 기둥 볼트 M6(접시머리, 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0155
+ },
+ "fixed_063.stl": {
+  "name": "바퀴 안쪽 판(알루미늄 4T) 오른",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.3846
+ },
+ "fixed_064.stl": {
+  "name": "안쪽 판-가운데 가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_065.stl": {
+  "name": "안쪽 판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_066.stl": {
+  "name": "안쪽 판-가운데 가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_067.stl": {
+  "name": "안쪽 판-뒤 가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_068.stl": {
+  "name": "안쪽 판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_069.stl": {
+  "name": "구동 기어 모터 24 V(지름 42 유성 감속 1/100 + 엔코더) 오른",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.75
+ },
+ "fixed_070.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_071.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_072.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_073.stl": {
+  "name": "모터 앞면 볼트 M4(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0018
+ },
+ "fixed_074.stl": {
+  "name": "모터 축(지름 8) 오른",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.01
+ },
+ "fixed_075.stl": {
+  "name": "안쪽 허브(플랜지 커플링 8) 오른",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.04
+ },
+ "fixed_076.stl": {
+  "name": "구동 바퀴 지름 200 오른",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.1,
+   0.11
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.55
+ },
+ "fixed_077.stl": {
+  "name": "바깥 허브(플랜지 커플링 10 + 지름 10 축) 오른",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.06
+ },
+ "fixed_078.stl": {
+  "name": "바퀴 바깥 판(알루미늄 6T) 오른",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.4428
+ },
+ "fixed_079.stl": {
+  "name": "바깥 베어링 6900ZZ 오른",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.01
+ },
+ "fixed_080.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_081.stl": {
+  "name": "버팀 기둥·뒤 가로대 볼트 M5x70(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.012
+ },
+ "fixed_082.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_083.stl": {
+  "name": "버팀 기둥 볼트 M6(접시머리, 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0155
+ },
+ "fixed_084.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_085.stl": {
+  "name": "버팀 기둥 볼트 M6(접시머리, 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0155
+ },
+ "fixed_086.stl": {
+  "name": "바퀴 판 버팀 기둥(알루미늄 지름 10, 48)",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.006
+ },
+ "fixed_087.stl": {
+  "name": "버팀 기둥 볼트 M6(접시머리, 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0155
+ },
+ "fixed_088.stl": {
+  "name": "배터리 받침대 2020",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.141
+ },
+ "fixed_089.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_090.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_091.stl": {
+  "name": "배터리 받침대 2020",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.141
+ },
+ "fixed_092.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_093.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_094.stl": {
+  "name": "상판 받침대 2020",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.141
+ },
+ "fixed_095.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_096.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_097.stl": {
+  "name": "상판 받침대 2020",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.141
+ },
+ "fixed_098.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_099.stl": {
+  "name": "받침대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0034
+ },
+ "fixed_100.stl": {
+  "name": "기둥 2040 왼",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.6888
+ },
+ "fixed_101.stl": {
+  "name": "기둥 밑 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_102.stl": {
+  "name": "기둥 밑 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_103.stl": {
+  "name": "기둥 발판(알루미늄 6T) 왼",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.4169
+ },
+ "fixed_104.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_105.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_106.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_107.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_108.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_109.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_110.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_111.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_112.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_113.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_114.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_115.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_116.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_117.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_118.stl": {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_119.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_120.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_121.stl": {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_122.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_123.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_124.stl": {
+  "name": "레일 MGN12 800 왼",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.6029
+ },
+ "fixed_125.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_126.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_127.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_128.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_129.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_130.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_131.stl": {
+  "name": "기둥 2040 오른",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.6888
+ },
+ "fixed_132.stl": {
+  "name": "기둥 밑 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_133.stl": {
+  "name": "기둥 밑 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_134.stl": {
+  "name": "기둥 발판(알루미늄 6T) 오른",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.4169
+ },
+ "fixed_135.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_136.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_137.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_138.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_139.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_140.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_141.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_142.stl": {
+  "name": "발판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_143.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_144.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_145.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_146.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_147.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_148.stl": {
+  "name": "발판-세로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_149.stl": {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_150.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_151.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_152.stl": {
+  "name": "발판-가로대 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_153.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_154.stl": {
+  "name": "발판-가로대 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_155.stl": {
+  "name": "레일 MGN12 800 오른",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.6029
+ },
+ "fixed_156.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_157.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_158.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_159.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_160.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_161.stl": {
+  "name": "레일 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_162.stl": {
+  "name": "기둥 뒤판(알루미늄 2T)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.6577
+ },
+ "fixed_163.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_164.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_165.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_166.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_167.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_168.stl": {
+  "name": "뒤판-가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_169.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_170.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_171.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_172.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_173.stl": {
+  "name": "뒤판-기둥 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_174.stl": {
+  "name": "뒤판-가로대 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_175.stl": {
+  "name": "기둥 머리판(알루미늄 4T)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.062
+ },
+ "fixed_176.stl": {
+  "name": "머리판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_177.stl": {
+  "name": "머리판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_178.stl": {
+  "name": "머리판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_179.stl": {
+  "name": "머리판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_180.stl": {
+  "name": "승강 모터 판(알루미늄 4T)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0407
+ },
+ "fixed_181.stl": {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_182.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_183.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_184.stl": {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_185.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_186.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_187.stl": {
+  "name": "나사 받침 판(알루미늄 4T)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0439
+ },
+ "fixed_188.stl": {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_189.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_190.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_191.stl": {
+  "name": "판 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "fixed_192.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_193.stl": {
+  "name": "판 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_194.stl": {
+  "name": "승강 모터 MKS SERVO42D(NEMA17 + 구동 보드)",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.42
+ },
+ "fixed_195.stl": {
+  "name": "모터 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_196.stl": {
+  "name": "모터 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_197.stl": {
+  "name": "모터 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_198.stl": {
+  "name": "모터 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_199.stl": {
+  "name": "축 이음(커플러 5-10)",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.03
+ },
+ "fixed_200.stl": {
+  "name": "아래 베어링 KFL000(무게 받음)",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.07
+ },
+ "fixed_201.stl": {
+  "name": "베어링 볼트 M6",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0038
+ },
+ "fixed_202.stl": {
+  "name": "베어링 볼트 M6",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0038
+ },
+ "fixed_203.stl": {
+  "name": "축 고정 칼라(내경 10)",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.02
+ },
+ "fixed_204.stl": {
+  "name": "사다리꼴 나사 T10 리드 2 (750 을 737 로 자름)",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.39
+ },
+ "fixed_205.stl": {
+  "name": "위 베어링 KFL000",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.07
+ },
+ "fixed_206.stl": {
+  "name": "베어링 볼트 M6",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0038
+ },
+ "fixed_207.stl": {
+  "name": "베어링 볼트 M6",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0038
+ },
+ "fixed_208.stl": {
+  "name": "시소 막대 2040",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.2352
+ },
+ "fixed_209.stl": {
+  "name": "시소 축 사이 끼움 고리 6",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.008
+ },
+ "fixed_210.stl": {
+  "name": "시소 축 볼트 M8(나일론 너트)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0252
+ },
+ "fixed_211.stl": {
+  "name": "시소 축 머리 와셔",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.003
+ },
+ "fixed_212.stl": {
+  "name": "시소 멈춤 판(알루미늄 3T)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0591
+ },
+ "fixed_213.stl": {
+  "name": "멈춤 판 받침 고리 2.7",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.003
+ },
+ "fixed_214.stl": {
+  "name": "멈춤 판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_215.stl": {
+  "name": "앞바퀴 축 판(알루미늄 8T) 왼",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0363
+ },
+ "fixed_216.stl": {
+  "name": "축 판 볼트 M5(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0043
+ },
+ "fixed_217.stl": {
+  "name": "축 판 볼트 M5(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0043
+ },
+ "fixed_218.stl": {
+  "name": "앞바퀴 축(어깨 볼트 지름 12, 나사 M10) 왼",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.05
+ },
+ "fixed_219.stl": {
+  "name": "앞 옴니휠 지름 100 왼",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.1,
+   0.11
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.35
+ },
+ "fixed_220.stl": {
+  "name": "충전 접점 받침 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0099
+ },
+ "fixed_221.stl": {
+  "name": "충전 접점 판(황동 1.5T) 왼(+)",
+  "kind": "구매",
+  "color": [
+   0.9,
+   0.72,
+   0.2
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.0171
+ },
+ "fixed_222.stl": {
+  "name": "접점 받침 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0008
+ },
+ "fixed_223.stl": {
+  "name": "접점 받침 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0008
+ },
+ "fixed_224.stl": {
+  "name": "멈춤 판 받침 고리 2.7",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.003
+ },
+ "fixed_225.stl": {
+  "name": "멈춤 판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "fixed_226.stl": {
+  "name": "앞바퀴 축 판(알루미늄 8T) 오른",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0363
+ },
+ "fixed_227.stl": {
+  "name": "축 판 볼트 M5(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0043
+ },
+ "fixed_228.stl": {
+  "name": "축 판 볼트 M5(접시머리)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0043
+ },
+ "fixed_229.stl": {
+  "name": "앞바퀴 축(어깨 볼트 지름 12, 나사 M10) 오른",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.05
+ },
+ "fixed_230.stl": {
+  "name": "앞 옴니휠 지름 100 오른",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.1,
+   0.11
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.35
+ },
+ "fixed_231.stl": {
+  "name": "충전 접점 받침 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0099
+ },
+ "fixed_232.stl": {
+  "name": "충전 접점 판(황동 1.5T) 오른(-)",
+  "kind": "구매",
+  "color": [
+   0.9,
+   0.72,
+   0.2
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.0171
+ },
+ "fixed_233.stl": {
+  "name": "접점 받침 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0008
+ },
+ "fixed_234.stl": {
+  "name": "접점 받침 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0008
+ },
+ "fixed_235.stl": {
+  "name": "전기 부품 판",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "frame",
+  "mass": 0.0814
+ },
+ "fixed_236.stl": {
+  "name": "부품 판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_237.stl": {
+  "name": "부품 판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_238.stl": {
+  "name": "부품 판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_239.stl": {
+  "name": "부품 판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_240.stl": {
+  "name": "구동 모터 드라이버 2채널(MDD10A)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.1
+ },
+ "fixed_241.stl": {
+  "name": "바퀴 제어 보드(엔코더 읽기, USB)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.02
+ },
+ "fixed_242.stl": {
+  "name": "전원 릴레이 40 A(비상 정지가 끊음)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.05
+ },
+ "fixed_243.stl": {
+  "name": "퓨즈 30 A",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.03
+ },
+ "fixed_244.stl": {
+  "name": "이상 다이오드(충전 역류 막음)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.02
+ },
+ "fixed_245.stl": {
+  "name": "배터리 25.6 V 10 Ah 리튬인산철(BMS 내장, KC)",
+  "kind": "구매",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 2.54
+ },
+ "fixed_246.stl": {
+  "name": "배터리 누름 띠(벨크로)",
+  "kind": "구매",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.02
+ },
+ "fixed_247.stl": {
+  "name": "리미트 스위치 아래",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.005
+ },
+ "fixed_248.stl": {
+  "name": "스위치 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0012
+ },
+ "fixed_249.stl": {
+  "name": "스위치 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0012
+ },
+ "fixed_250.stl": {
+  "name": "리미트 스위치 위",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.005
+ },
+ "fixed_251.stl": {
+  "name": "스위치 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0012
+ },
+ "fixed_252.stl": {
+  "name": "스위치 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0012
+ },
+ "fixed_253.stl": {
+  "name": "몸통 덮개 뒤 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.2145
+ },
+ "fixed_254.stl": {
+  "name": "몸통 덮개 뒤 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.2145
+ },
+ "fixed_255.stl": {
+  "name": "몸통 덮개 앞 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1418
+ },
+ "fixed_256.stl": {
+  "name": "몸통 덮개 앞 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1418
+ },
+ "fixed_257.stl": {
+  "name": "덮개 볼트 M5(뒤 가로대로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0049
+ },
+ "fixed_258.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_259.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_260.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_261.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_262.stl": {
+  "name": "덮개-앞코 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.001
+ },
+ "fixed_263.stl": {
+  "name": "덮개 볼트 M5(뒤 가로대로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0049
+ },
+ "fixed_264.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_265.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_266.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_267.stl": {
+  "name": "덮개 볼트 M3(바깥 판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_268.stl": {
+  "name": "덮개-앞코 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.001
+ },
+ "fixed_269.stl": {
+  "name": "상판 뒤 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1486
+ },
+ "fixed_270.stl": {
+  "name": "상판 뒤 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1486
+ },
+ "fixed_271.stl": {
+  "name": "상판 앞 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.0903
+ },
+ "fixed_272.stl": {
+  "name": "상판 앞 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.0903
+ },
+ "fixed_273.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_274.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_275.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_276.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_277.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_278.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_279.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_280.stl": {
+  "name": "상판 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "fixed_281.stl": {
+  "name": "앞코 덮개 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.251
+ },
+ "fixed_282.stl": {
+  "name": "앞코 볼트 M5(앞 가로대로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0046
+ },
+ "fixed_283.stl": {
+  "name": "앞코 덮개 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.251
+ },
+ "fixed_284.stl": {
+  "name": "앞코 볼트 M5(앞 가로대로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0046
+ },
+ "fixed_285.stl": {
+  "name": "기둥 옆 덮개 1 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1411
+ },
+ "fixed_286.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_287.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_288.stl": {
+  "name": "솔 띠(가운데 틈 가림) 1 왼",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.01
+ },
+ "fixed_289.stl": {
+  "name": "기둥 앞 가림판 1 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.0609
+ },
+ "fixed_290.stl": {
+  "name": "가림판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_291.stl": {
+  "name": "기둥 옆 덮개 1 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1411
+ },
+ "fixed_292.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_293.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_294.stl": {
+  "name": "솔 띠(가운데 틈 가림) 1 오른",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.01
+ },
+ "fixed_295.stl": {
+  "name": "기둥 앞 가림판 1 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.0609
+ },
+ "fixed_296.stl": {
+  "name": "가림판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_297.stl": {
+  "name": "기둥 옆 덮개 2 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1398
+ },
+ "fixed_298.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_299.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_300.stl": {
+  "name": "솔 띠(가운데 틈 가림) 2 왼",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.01
+ },
+ "fixed_301.stl": {
+  "name": "기둥 앞 가림판 2 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.0603
+ },
+ "fixed_302.stl": {
+  "name": "가림판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_303.stl": {
+  "name": "기둥 옆 덮개 2 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1431
+ },
+ "fixed_304.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_305.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_306.stl": {
+  "name": "솔 띠(가운데 틈 가림) 2 오른",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.01
+ },
+ "fixed_307.stl": {
+  "name": "기둥 앞 가림판 2 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.0603
+ },
+ "fixed_308.stl": {
+  "name": "가림판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_309.stl": {
+  "name": "기둥 옆 덮개 3 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1392
+ },
+ "fixed_310.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_311.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_312.stl": {
+  "name": "솔 띠(가운데 틈 가림) 3 왼",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.01
+ },
+ "fixed_313.stl": {
+  "name": "기둥 앞 가림판 3 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.06
+ },
+ "fixed_314.stl": {
+  "name": "가림판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_315.stl": {
+  "name": "기둥 옆 덮개 3 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1392
+ },
+ "fixed_316.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_317.stl": {
+  "name": "옆 덮개 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "fixed_318.stl": {
+  "name": "솔 띠(가운데 틈 가림) 3 오른",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.01
+ },
+ "fixed_319.stl": {
+  "name": "기둥 앞 가림판 3 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.06
+ },
+ "fixed_320.stl": {
+  "name": "가림판 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "fixed_321.stl": {
+  "name": "기둥 머리 덮개",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "fixed",
+  "tag": "cover",
+  "mass": 0.1499
+ },
+ "fixed_322.stl": {
+  "name": "머리 덮개 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.001
+ },
+ "fixed_323.stl": {
+  "name": "머리 덮개 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "fixed",
+  "tag": "bolt",
+  "mass": 0.001
+ },
+ "fixed_324.stl": {
+  "name": "비상 정지 버튼(지름 22, 패널 밑 44)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "elec",
+  "mass": 0.095
+ },
+ "fixed_325.stl": {
+  "name": "배터리 → 퓨즈(24 V)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_326.stl": {
+  "name": "퓨즈 → 릴레이",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_327.stl": {
+  "name": "릴레이 → 드라이버",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_328.stl": {
+  "name": "이상 다이오드 → 배터리(충전)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_329.stl": {
+  "name": "드라이버 → 구동 모터 왼(전원 + 엔코더)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.62,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_330.stl": {
+  "name": "충전 접점 왼 → 이상 다이오드",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_331.stl": {
+  "name": "드라이버 → 구동 모터 오른(전원 + 엔코더)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.62,
+   0.25
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_332.stl": {
+  "name": "충전 접점 오른 → 이상 다이오드",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_333.stl": {
+  "name": "드라이버 → 바퀴 제어 보드",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_334.stl": {
+  "name": "릴레이 → 승강 모터(24 V)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_335.stl": {
+  "name": "릴레이·퓨즈 → 체인(24 V 3가닥)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_336.stl": {
+  "name": "바퀴 제어 보드 USB → 체인",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_337.stl": {
+  "name": "승강 모터 RS485 → 체인",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_338.stl": {
+  "name": "비상 정지 선(왼쪽 덮개 속 → 릴레이)",
+  "kind": "구매",
+  "color": [
+   0.98,
+   0.42,
+   0.02
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_339.stl": {
+  "name": "리미트 스위치 선(위)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "fixed_340.stl": {
+  "name": "리미트 스위치 선(아래)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "fixed",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_000.stl": {
+  "name": "이동판(알루미늄 5T, 레이저 재단)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.5337
+ },
+ "carriage_001.stl": {
+  "name": "어깨 막대 2040",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.3528
+ },
+ "carriage_002.stl": {
+  "name": "어깨 막대 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_003.stl": {
+  "name": "어깨 막대 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_004.stl": {
+  "name": "어깨 막대 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_005.stl": {
+  "name": "어깨 막대 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_006.stl": {
+  "name": "어깨 막대 밑 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "carriage_007.stl": {
+  "name": "어깨 막대 밑 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "carriage_008.stl": {
+  "name": "어깨 막대 밑 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "carriage_009.stl": {
+  "name": "어깨 막대 밑 이음쇠",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.0054
+ },
+ "carriage_010.stl": {
+  "name": "어깨 막대 밑 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "carriage_011.stl": {
+  "name": "어깨 막대 밑 이음쇠 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "carriage_012.stl": {
+  "name": "목 기둥 2020",
+  "kind": "구매",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.1128
+ },
+ "carriage_013.stl": {
+  "name": "목 기둥 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_014.stl": {
+  "name": "목 기둥 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_015.stl": {
+  "name": "목 기둥 볼트 M5(판 뒤에서)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0031
+ },
+ "carriage_016.stl": {
+  "name": "레일 블록 MGN12H 왼1",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.054
+ },
+ "carriage_017.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_018.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_019.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_020.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_021.stl": {
+  "name": "레일 블록 MGN12H 왼2",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.054
+ },
+ "carriage_022.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_023.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_024.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_025.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_026.stl": {
+  "name": "레일 블록 MGN12H 오른1",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.054
+ },
+ "carriage_027.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_028.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_029.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_030.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_031.stl": {
+  "name": "레일 블록 MGN12H 오른2",
+  "kind": "구매",
+  "color": [
+   0.56,
+   0.58,
+   0.61
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.054
+ },
+ "carriage_032.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_033.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_034.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_035.stl": {
+  "name": "블록 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_036.stl": {
+  "name": "너트 받침(알루미늄, 틈을 지나는 목은 폭 8)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.044
+ },
+ "carriage_037.stl": {
+  "name": "너트 받침 볼트 M4",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0017
+ },
+ "carriage_038.stl": {
+  "name": "너트 받침 볼트 M4",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0017
+ },
+ "carriage_039.stl": {
+  "name": "나사 너트 T10(황동)",
+  "kind": "구매",
+  "color": [
+   0.9,
+   0.72,
+   0.2
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.06
+ },
+ "carriage_040.stl": {
+  "name": "체인 팔(체인 끝을 뒷면에 나사로 묾)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.0236
+ },
+ "carriage_041.stl": {
+  "name": "체인 팔 볼트 M4",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0022
+ },
+ "carriage_042.stl": {
+  "name": "스위치 누름 막대(알루미늄 각재 12 x 18)",
+  "kind": "가공",
+  "color": [
+   0.74,
+   0.76,
+   0.79
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.021
+ },
+ "carriage_043.stl": {
+  "name": "누름 막대 볼트 M4",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0022
+ },
+ "carriage_044.stl": {
+  "name": "팔 받침 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.1804
+ },
+ "carriage_045.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_046.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_047.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_048.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_049.stl": {
+  "name": "팔 받침 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.1804
+ },
+ "carriage_050.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_051.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_052.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_053.stl": {
+  "name": "받침 볼트 M5x16",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0037
+ },
+ "carriage_054.stl": {
+  "name": "가슴 통(뒤는 이동판에, 밑은 어깨 막대에)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "cover",
+  "mass": 0.1813
+ },
+ "carriage_055.stl": {
+  "name": "가슴 앞 뚜껑(나사 2개)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "cover",
+  "mass": 0.0629
+ },
+ "carriage_056.stl": {
+  "name": "가슴 통 볼트 M5(어깨 막대로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0025
+ },
+ "carriage_057.stl": {
+  "name": "가슴 통 볼트 M5(이동판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0023
+ },
+ "carriage_058.stl": {
+  "name": "가슴 뚜껑 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.001
+ },
+ "carriage_059.stl": {
+  "name": "가슴 통 볼트 M5(이동판으로)",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0023
+ },
+ "carriage_060.stl": {
+  "name": "가슴 뚜껑 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.001
+ },
+ "carriage_061.stl": {
+  "name": "라즈베리파이 5 + DX-M1(겹침, 세움)",
+  "kind": "보유",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.2
+ },
+ "carriage_062.stl": {
+  "name": "강압 24→12 V 20 A(서보용)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.2
+ },
+ "carriage_063.stl": {
+  "name": "강압 24→5 V 5 A(컴퓨터용)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.03
+ },
+ "carriage_064.stl": {
+  "name": "서보 보드 왼 팔",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.02
+ },
+ "carriage_065.stl": {
+  "name": "서보 보드 오른 팔",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.02
+ },
+ "carriage_066.stl": {
+  "name": "팬 40 mm",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.02
+ },
+ "carriage_067.stl": {
+  "name": "머리 받침(목 기둥 끝을 물고 카메라를 받침)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "frame",
+  "mass": 0.059
+ },
+ "carriage_068.stl": {
+  "name": "머리 받침 볼트 M5",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0028
+ },
+ "carriage_069.stl": {
+  "name": "목 덮개(카메라 선을 감춤)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "cover",
+  "mass": 0.0137
+ },
+ "carriage_070.stl": {
+  "name": "목 덮개 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0016
+ },
+ "carriage_071.stl": {
+  "name": "끄덕임 서보 STS3215",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "carriage",
+  "tag": "elec",
+  "mass": 0.055
+ },
+ "carriage_072.stl": {
+  "name": "머리 덮개(챙)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "carriage",
+  "tag": "cover",
+  "mass": 0.073
+ },
+ "carriage_073.stl": {
+  "name": "머리 덮개 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_074.stl": {
+  "name": "머리 덮개 볼트 M3",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "carriage",
+  "tag": "bolt",
+  "mass": 0.0009
+ },
+ "carriage_075.stl": {
+  "name": "체인 끝 → 가슴: 24 V(모터용·컴퓨터용·접지 3가닥)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_076.stl": {
+  "name": "체인 끝 → 가슴: USB(바퀴 보드)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_077.stl": {
+  "name": "체인 끝 → 가슴: RS485(승강 모터)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_078.stl": {
+  "name": "D435 USB 3(목 덮개 속)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_079.stl": {
+  "name": "끄덕임 서보 선(목 덮개 속)",
+  "kind": "구매",
+  "color": [
+   0.98,
+   0.42,
+   0.02
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_080.stl": {
+  "name": "팔 서보 선 왼(12 V + 버스)",
+  "kind": "구매",
+  "color": [
+   0.98,
+   0.42,
+   0.02
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "carriage_081.stl": {
+  "name": "팔 서보 선 오른(12 V + 버스)",
+  "kind": "구매",
+  "color": [
+   0.98,
+   0.42,
+   0.02
+  ],
+  "group": "carriage",
+  "tag": "wire",
+  "mass": 0.01
+ },
+ "camera_000.stl": {
+  "name": "D435 카메라",
+  "kind": "보유",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "camera",
+  "tag": "elec",
+  "mass": 0.072
+ },
+ "camera_001.stl": {
+  "name": "카메라 요람(뒤 M3 2개로 카메라를 물고 서보 혼에 물림)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "camera",
+  "tag": "frame",
+  "mass": 0.0127
+ },
+ "dock_000.stl": {
+  "name": "충전대 바닥 띠 왼",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.604
+ },
+ "dock_001.stl": {
+  "name": "충전 스프링 핀 왼(+)",
+  "kind": "구매",
+  "color": [
+   0.9,
+   0.72,
+   0.2
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.005
+ },
+ "dock_002.stl": {
+  "name": "충전대 볼트 M4",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "dock",
+  "tag": "bolt",
+  "mass": 0.002
+ },
+ "dock_003.stl": {
+  "name": "충전대 바닥 띠 오른",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.604
+ },
+ "dock_004.stl": {
+  "name": "충전 스프링 핀 오른(-)",
+  "kind": "구매",
+  "color": [
+   0.9,
+   0.72,
+   0.2
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.005
+ },
+ "dock_005.stl": {
+  "name": "충전대 볼트 M4",
+  "kind": "구매",
+  "color": [
+   0.42,
+   0.42,
+   0.45
+  ],
+  "group": "dock",
+  "tag": "bolt",
+  "mass": 0.002
+ },
+ "dock_006.stl": {
+  "name": "충전대 뒷벽(속에 릴레이·리드 스위치, 앞에 표지)",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.2446
+ },
+ "dock_007.stl": {
+  "name": "충전대 뒤 뚜껑",
+  "kind": "출력",
+  "color": [
+   0.035,
+   0.035,
+   0.04
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.1513
+ },
+ "dock_008.stl": {
+  "name": "충전대 릴레이 보드",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.04
+ },
+ "dock_009.stl": {
+  "name": "리드 스위치(로봇 앞코의 자석을 느낌)",
+  "kind": "구매",
+  "color": [
+   0.1,
+   0.45,
+   0.25
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.002
+ },
+ "dock_010.stl": {
+  "name": "표지(ArUco 80 mm)",
+  "kind": "출력",
+  "color": [
+   0.92,
+   0.92,
+   0.9
+  ],
+  "group": "dock",
+  "tag": "dock",
+  "mass": 0.002
+ },
+ "acc_000.stl": {
+  "name": "바구니(기성품 예시 248 x 390 x 150)",
+  "kind": "구매",
+  "color": [
+   0.8,
+   0.78,
+   0.72
+  ],
+  "group": "acc",
+  "tag": "acc",
+  "mass": 0.35
+ },
+ "flex_200_0.stl": {
+  "name": "케이블 체인 10 x 15",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "flex",
+  "h": 200.0,
+  "tag": "frame",
+  "mass": 0.12
+ },
+ "flex_200_1.stl": {
+  "name": "체인 속 24 V(모터용·컴퓨터용·접지 3가닥)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "flex",
+  "h": 200.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_200_2.stl": {
+  "name": "체인 속 USB(바퀴 보드)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 200.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_200_3.stl": {
+  "name": "체인 속 RS485(승강 모터)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 200.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_450_0.stl": {
+  "name": "케이블 체인 10 x 15",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "flex",
+  "h": 450.0,
+  "tag": "frame",
+  "mass": 0.12
+ },
+ "flex_450_1.stl": {
+  "name": "체인 속 24 V(모터용·컴퓨터용·접지 3가닥)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "flex",
+  "h": 450.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_450_2.stl": {
+  "name": "체인 속 USB(바퀴 보드)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 450.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_450_3.stl": {
+  "name": "체인 속 RS485(승강 모터)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 450.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_740_0.stl": {
+  "name": "케이블 체인 10 x 15",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "flex",
+  "h": 740.0,
+  "tag": "frame",
+  "mass": 0.12
+ },
+ "flex_740_1.stl": {
+  "name": "체인 속 24 V(모터용·컴퓨터용·접지 3가닥)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "flex",
+  "h": 740.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_740_2.stl": {
+  "name": "체인 속 USB(바퀴 보드)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 740.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_740_3.stl": {
+  "name": "체인 속 RS485(승강 모터)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 740.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_820_0.stl": {
+  "name": "케이블 체인 10 x 15",
+  "kind": "구매",
+  "color": [
+   0.22,
+   0.22,
+   0.24
+  ],
+  "group": "flex",
+  "h": 820.0,
+  "tag": "frame",
+  "mass": 0.12
+ },
+ "flex_820_1.stl": {
+  "name": "체인 속 24 V(모터용·컴퓨터용·접지 3가닥)",
+  "kind": "구매",
+  "color": [
+   0.85,
+   0.08,
+   0.08
+  ],
+  "group": "flex",
+  "h": 820.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_820_2.stl": {
+  "name": "체인 속 USB(바퀴 보드)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 820.0,
+  "tag": "wire",
+  "mass": 0.02
+ },
+ "flex_820_3.stl": {
+  "name": "체인 속 RS485(승강 모터)",
+  "kind": "구매",
+  "color": [
+   0.08,
+   0.35,
+   0.95
+  ],
+  "group": "flex",
+  "h": 820.0,
+  "tag": "wire",
+  "mass": 0.02
+ }
+}
