@@ -94,7 +94,7 @@ for i, (t, c, lab) in enumerate([('A+', '+', '빨강 A+'), ('A-', '-', '검정 A
     d.lead(f'ST.{t}', 372, 168 - i * 4.5, 362, 168 - i * 4.5, c, lab, 'L')
 for k, x, y, nm, dd in (('LS', 256, 136, '아래 끝 스위치', 'B'), ('US', 396, 96, '위 끝 스위치', 'B')):
     d.box(x, y, 20, 10, '#2d2d2d', None); d.note(x + 10, y + 7, nm, ha='center', color='white', fontsize=8, weight='bold')
-    d.note(x + 10, y + 3.2, '몸통 글자 C·NO·NC 확인', ha='center', color='#ffd84d', fontsize=6.5)
+    d.note(x + 10, y + 3.2, '앞면 글자 1·3·2 = C·NO·NC', ha='center', color='#ffd84d', fontsize=6.5)
     for i, t in enumerate(['C', 'NO', 'NC']): d.pin(f'{k}.{t}', x + 4 + i * 6, y, t, dd, size=1.8)
 d.box(354, 108, 24, 9, '#1a1a1a', None); d.note(366, 112.5, 'USB-RS485 (CH340)', ha='center', color='white', fontsize=8, weight='bold', va='center')
 d.pin('RS.A', 354, 114.5, 'A+', 'L', shape='o', size=2); d.pin('RS.B', 354, 110.5, 'B-', 'L', shape='o', size=2); d.pin('RS.U', 378, 112.5, 'USB-A', 'R', size=2)
@@ -117,7 +117,7 @@ d.names.update({'CH': '충전기 14.6 V', 'MS': '마이크로 스위치 V-156', 
 d.ax.add_patch(Rectangle((44, 2), 52, 92, fc='#f6f3ea', ec='#bbb', ls=':', zorder=0)); d.note(46, 90, '충전대(벽)', fontsize=11, weight='bold')
 d.box(48, 66, 20, 14, '#333', None); d.note(58, 73, '충전기\n14.6 V 5 A', ha='center', color='white', fontsize=8.5, weight='bold', va='center')
 d.lead('CH.+', 68, 77, 76, 77, '+', '+', 'R'); d.lead('CH.-', 68, 69, 76, 69, '-', '-', 'R')
-d.box(72, 52, 20, 10, '#2d2d2d', None); d.note(82, 59, 'V-156 마이크로 스위치', ha='center', color='white', fontsize=7.5, weight='bold'); d.note(82, 55.2, '몸통 글자 C·NO·NC 확인', ha='center', color='#ffd84d', fontsize=6.5)
+d.box(72, 52, 20, 10, '#2d2d2d', None); d.note(82, 59, 'V-156 마이크로 스위치', ha='center', color='white', fontsize=7.5, weight='bold'); d.note(82, 55.2, '롤러 쪽 끝부터 COM·NO·NC', ha='center', color='#ffd84d', fontsize=6.5)
 for i, t in enumerate(['C', 'NO', 'NC']): d.pin(f'MS.{t}', 76 + i * 6, 52, t, 'B', size=1.8)
 for k, x, y, nm in (('DL', 66, 30, '왼쪽 볼트'), ('DR', 66, 8, '오른쪽 볼트'), ('RL', 104, 30, '범퍼 왼쪽 볼트'), ('RR', 104, 8, '범퍼 오른쪽 볼트')):
     d.box(x, y, 14, 8, '#c9a227', None); d.note(x + 7, y + 10, nm, ha='center', fontsize=8, weight='bold')

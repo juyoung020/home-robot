@@ -87,8 +87,8 @@ d.wire('OD.R2', 'RB.2', 'o', '저항에 달린 선', via=('pts', [(90, 88.5), (1
 d.wire('MP', 'F4.1', '+', R16, via=14)
 d.wire('F4.2', 'UP.IN+', '+', R16, via=('pts', [(44, 30), (44, 4), (86, 4), (86, 25)]))
 d.wire('BN', 'UP.IN-', '-', B16, via=('pts', [(10, 14), (10, 2), (88, 2), (88, 20.4)]))
-d.wire('UP.OUT+', 'MK.V+', 'y', R16 + ' (체인으로)', via=('pts', [(96, 11.2), (96, 42), (160, 42), (160, 31)]))
-d.wire('UP.OUT-', 'MK.GND2', '-', B16 + ' (체인으로)', via=('pts', [(92, 15.8), (92, 43.5), (162, 43.5), (162, 26.5)]))
+d.wire('UP.OUT+', 'MK.V+', 'y', R16 + ' (체인으로)', via=('pts', [(96, 11.2), (96, 42), (160, 42), (160, 32.5)]))
+d.wire('UP.OUT-', 'MK.GND2', '-', B16 + ' (체인으로)', via=('pts', [(92, 15.8), (92, 43.5), (162, 43.5), (162, 28)]))
 d.wire('MP', 'K3.13', '+', R20, via=('pts', [(8, 98), (163.8, 98)]))
 d.wire('BN', 'K3.14', '-', B20, via=('pts', [(4, 14), (4, 0.5), (199, 0.5), (199, 84)]))
 ALL['w_03'] = d.save('w_03.png', [
@@ -173,7 +173,7 @@ for i, (t, c, lab) in enumerate([('A+', '+', '빨강 A+'), ('A-', '-', '검정 A
 d.servo42d('MK', 56, 40)
 for k, x, y, nm, dd in (('LS', 4, 20, '아래 끝 스위치', 'B'), ('US', 96, 6, '위 끝 스위치', 'T')):
     d.box(x, y, 20, 10, '#2d2d2d', None); d.note(x + 10, y + (7 if dd == 'B' else 3), nm, ha='center', color='white', fontsize=8, weight='bold')
-    d.note(x + 10, y + (3.2 if dd == 'B' else 6.6), '몸통 글자 C·NO·NC 확인', ha='center', color='#ffd84d', fontsize=6.5)
+    d.note(x + 10, y + (3.2 if dd == 'B' else 6.6), '앞면 글자 1·3·2 = C·NO·NC', ha='center', color='#ffd84d', fontsize=6.5)
     for i, t in enumerate(['C', 'NO', 'NC']): d.pin(f'{k}.{t}', x + 4 + i * 6, y + (0 if dd == 'B' else 10), t, dd, size=1.8)
 d.box(104, 66, 24, 9, '#1a1a1a', None); d.note(116, 70.5, 'USB-RS485 (CH340)', ha='center', color='white', fontsize=8, weight='bold')
 d.pin('RS.A', 104, 72.5, 'A+', 'L', shape='o', size=2); d.pin('RS.B', 104, 68.5, 'B-', 'L', shape='o', size=2); d.pin('RS.U', 128, 70.5, 'USB-A', 'R', size=2)
@@ -182,21 +182,21 @@ d.wire('ST.A+', 'MK.A+', '+', '모터 선(꽂음/물림)', via=('y', 84))
 d.wire('ST.A-', 'MK.A-', '-', '모터 선', via=('y', 82))
 d.wire('ST.B+', 'MK.B+', 'b', '모터 선', via=('y', 80))
 d.wire('ST.B-', 'MK.B-', 'g', '모터 선', via=('y', 78))
-d.wire('LS.C', 'MK.GND', '-', B20, via=('pts', [(8, 14), (46, 14), (46, 62.5)]))
-d.wire('LS.NO', 'MK.IN', 'b', '20 AWG', via=('pts', [(14, 12), (48, 12), (48, 58)]))
-d.wire('MK.485A', 'RS.A', 'b', '20 AWG 두 가닥 꼬아서(체인으로)', via=('pts', [(62, 35), (99, 35), (99, 72.5)]))
-d.wire('MK.485B', 'RS.B', 'p', '20 AWG 두 가닥 꼬아서(체인으로)', via=('pts', [(66, 33), (97, 33), (97, 68.5)]))
+d.wire('LS.C', 'MK.GND', '-', B20, via=('pts', [(8, 14), (44, 14), (44, 64.5)]))
+d.wire('LS.NO', 'MK.IN', 'b', '20 AWG', via=('pts', [(14, 12), (46, 12), (46, 60)]))
+d.wire('MK.485A', 'RS.A', 'b', '20 AWG 두 가닥 꼬아서(체인으로)', via=('pts', [(50, 55.5), (50, 35), (97, 35), (97, 72.5)]))
+d.wire('MK.485B', 'RS.B', 'p', '20 AWG 두 가닥 꼬아서(체인으로)', via=('pts', [(52, 51), (52, 33), (99, 33), (99, 68.5)]))
 d.wire('RS.U', 'PI.U3', 'w', '꽂음(USB2 위)', via=('pts', [(199, 70.5), (199, 22)]))
 d.wire('US.C', 'PI.9', '-', B20 + ' + 암 점퍼', via=('pts', [(100, 42)]))
 d.wire('US.NO', 'PI.11', 'b', '20 AWG + 암 점퍼', via=('pts', [(106, 39.5)]))
 ALL['w_06'] = d.save('w_06.png', [
     '스테퍼 4선을 SERVO42D 위 단자에: 빨강 A+, 검정 A-, 파랑 B+, 초록 B-(판매 그림)(선 1~4).',
     '아래 끝 스위치 C 를 SERVO42D 왼쪽 GND, NO 를 IN 에(선 5·6). 보드 메뉴에서 원점 잡기 입력을 켠다.',
-    'SERVO42D 의 485 A·B 를 꼬은 20 AWG 두 가닥으로 변환기 A+·B- 에(선 7·8). 판의 글자를 보고 꽂는다.',
+    'SERVO42D 왼쪽 단자 넷째 A, 다섯째 B 를 꼬은 20 AWG 두 가닥으로 변환기 A+·B- 에(선 7·8). 그 밑 120 Ω 점퍼는 OFF(보드 1대).',
     '변환기를 라즈베리파이 USB2 위 구멍에 꽂는다(선 9).',
     '위 끝 스위치 C 를 파이 9번 핀(GND), NO 를 11번 핀(GPIO17)에(선 10·11). 프로그램에서 내부 풀업을 켜고, 0 이 되면 멈춘다.',
     '확인: 스위치를 손으로 누를 때 SERVO42D 화면과 파이(gpioget gpiochip0 17)에서 값이 바뀐다.'],
-    'SERVO42D 의 485 단자 자리는 판매 그림에서 읽지 못했다(CAN 판 그림 기준 자리). 꽂기 전에 판 글자를 확인한다.',
+    '변환기 GND 단자가 있으면 SERVO42D 왼쪽 GND 와 이어 둔다(공식 설명서: 두 쪽 GND 공통).',
     [('SERVO42D(배선 3)', 1), ('끝 스위치', 2), ('USB-RS485 변환기', 1), ('20 AWG 전선', '약 1 m x 2 + 0.6 m x 2'), ('암 점퍼 끝(가진 것)', 2)])
 
 # ================= 7. 서보·컴퓨터 =================
@@ -252,7 +252,7 @@ d.ax.plot([84, 84], [0, 90], color='#999', ls=':', lw=1.5)
 d.names.update({'CH': '충전기 14.6 V', 'MS': '마이크로 스위치 V-156', 'DL': '충전대 왼쪽 볼트', 'DR': '충전대 오른쪽 볼트', 'RL': '범퍼 왼쪽 볼트', 'RR': '범퍼 오른쪽 볼트', 'ID': '이상 다이오드 XL74610', 'J2': 'XT90 J2(수)', 'BAT': '배터리 선 B'})
 d.box(4, 54, 22, 16, '#333', None); d.note(15, 64, '충전기\n14.6 V 5 A', ha='center', color='white', fontsize=9, weight='bold')
 d.lead('CH.+', 26, 66, 34, 66, '+', '+ (플러그 잘라 냄)', 'R'); d.lead('CH.-', 26, 58, 34, 58, '-', '-', 'R')
-d.box(40, 70, 20, 10, '#2d2d2d', None); d.note(50, 77, 'V-156 마이크로 스위치', ha='center', color='white', fontsize=7.5, weight='bold'); d.note(50, 73, '몸통 글자 C·NO·NC 확인', ha='center', color='#ffd84d', fontsize=6.5)
+d.box(40, 70, 20, 10, '#2d2d2d', None); d.note(50, 77, 'V-156 마이크로 스위치', ha='center', color='white', fontsize=7.5, weight='bold'); d.note(50, 73, '롤러 쪽 끝부터 COM·NO·NC', ha='center', color='#ffd84d', fontsize=6.5)
 for i, t in enumerate(['C', 'NO', 'NC']): d.pin(f'MS.{t}', 44 + i * 6, 70, t, 'B', size=1.8)
 for k, x, y, nm in (('DL', 66, 40, '왼쪽 볼트'), ('DR', 66, 16, '오른쪽 볼트'), ('RL', 92, 40, '범퍼 왼쪽 볼트'), ('RR', 92, 16, '범퍼 오른쪽 볼트')):
     d.box(x, y, 14, 8, '#c9a227', None); d.note(x + 7, y + 10, nm, ha='center', fontsize=8, weight='bold')

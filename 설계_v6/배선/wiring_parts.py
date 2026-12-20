@@ -148,15 +148,17 @@ class D:
         s.pin(f'{k}.USB', x + 34, y, 'USB-C', 'B', size=2.2)
 
     def servo42d(s, k, x, y):
-        """MKS SERVO42D RS485. 위: 모터 B- B+ A- A+, 왼쪽: 5V GND IN, 오른쪽: V+ GND COM STP DIR. 485 단자는 판 아래 왼쪽(판 글자 확인)."""
+        """MKS SERVO42D RS485 (공식 RS485 설명서 V1.0.9 1.4절). 위: 모터 B- B+ A- A+,
+        왼쪽 5핀 나사 단자(위→아래): 5V GND IN A B, 그 밑 점퍼 = RS485 120 옴 종단(1대면 OFF),
+        오른쪽 6핀(위→아래): V+ GND COM EN STP DIR."""
         w = h = 36; s.names[k] = 'SERVO42D'
         s.box(x, y, w, h, '#151515'); s.note(x + w / 2, y + h / 2, 'MKS SERVO42D\nRS485', ha='center', va='center', color='white', fontsize=9.5, weight='bold')
         for i, t in enumerate(['B-', 'B+', 'A-', 'A+']): s.pin(f'{k}.{t}', x + 11 + i * 4.5, y + h, t, 'T', shape='o', size=2)
-        for i, t in enumerate(['5V', 'GND', 'IN']): s.pin(f'{k}.{t}', x, y + 27 - i * 4.5, t, 'L', shape='o', size=2)
-        for i, t in enumerate(['V+', 'GND2', 'COM', 'STP', 'DIR']): s.pin(f'{k}.{t}', x + w, y + 29 - i * 4.5, t.replace('2', ''), 'R', shape='o', size=2)
-        for i, t in enumerate(['485A', '485B']): s.pin(f'{k}.{t}', x + 6 + i * 4, y, t.replace('485', '485 '), 'B', size=1.6)
-        s.note(x + 8, y - 9, '485 자리: 판 글자 확인', fontsize=7, ha='center', color='#c00')
-        s.note(x + w / 2, y + 4, 'Menu  Enter  Next', ha='center', color='#ccc', fontsize=7)
+        for i, (t, lab) in enumerate([('5V', '5V'), ('GND', 'GND'), ('IN', 'IN'), ('485A', '485 A'), ('485B', '485 B')]):
+            s.pin(f'{k}.{t}', x, y + 29 - i * 4.5, lab, 'L', shape='o', size=2)
+        for i, t in enumerate(['V+', 'GND2', 'COM', 'EN', 'STP', 'DIR']): s.pin(f'{k}.{t}', x + w, y + 30.5 - i * 4.5, t.replace('2', ''), 'R', shape='o', size=2)
+        s.note(x + 6, y + 3.5, '점퍼 120Ω\nOFF(1대)', fontsize=6.5, ha='center', color='#ffd84d')
+        s.note(x + w / 2 + 4, y + 4, 'Menu  Enter  Next', ha='center', color='#ccc', fontsize=7)
 
     def jd1912(s, k, x, y, nm):
         """자동차 릴레이 JD1912 4핀(ISO 미니). 밑면: 87 위, 30 아래, 85 왼쪽, 86 오른쪽. 소켓 선에 번호표가 붙어 온다."""
