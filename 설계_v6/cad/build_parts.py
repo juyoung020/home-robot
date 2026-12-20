@@ -198,13 +198,11 @@ def _(): return lump('강압기_5V', (-55, -5, -125, -98, ZE, ZE + 22), C_MOTOR,
 @part('승압기_24V', '구매')
 def _(): return lump('승압기_24V', (100, 160, 100, 135, ZE, ZE + 22), C_MOTOR, 0.08, '승강 모터 전원 24 V 승압기 (12 -> 24 V, 5 A)')
 @part('제동저항', '구매')
-def _(): return lump('제동저항', (100, 160, 60, 80, ZE, ZE + 16), C_ALU, 0.05, '구동 보드 제동 저항 2 옴 50 W (알루미늄 몸)')
+def _(): return lump('제동저항', (100, 160, 60, 80, ZE, ZE + 16), C_ALU, 0.05, '구동 보드 제동 저항 2 옴 50 W (알루미늄 몸, 구동 보드 상자에 들어 있다)')
 @part('퓨즈릴레이', '구매')
-def _(): return lump('퓨즈릴레이', (35, 95, 70, 110, ZE, ZE + 35), C_MOTOR, 0.10, '퓨즈 40 A + 릴레이 2개(주 전원, 모터 전원) + 사전 충전 저항')
+def _(): return lump('퓨즈릴레이', (35, 95, 70, 110, ZE, ZE + 35), C_MOTOR, 0.10, '퓨즈 40 A + 자동차용 릴레이 2개(주 전원, 모터 전원) + 4극 제동 릴레이 1개')
 @part('관성센서', '보유')
 def _(): return lump('관성센서', (-10, 10, -20, -5, ZE, ZE + 3), C_PCB, 0.003, 'ICM-42688-P 보드: 구동 축 가운데 위에 둔다', '보유')
-@part('팬_4010', '구매')
-def _(): return lump('팬_4010', (FAN_XY[0] - 20, FAN_XY[0] + 20, FAN_XY[1] - 20, FAN_XY[1] + 20, DK_Z[1], DK_Z[1] + 10), C_MOTOR, 0.02, '팬 40 x 40 x 10, 12 V: 전장판 구멍으로 아래로 뺀다')
 @part('서보보드', '구매')
 def _(): return lump('서보보드', BRD_BOX, C_PCB, 0.02, 'Waveshare Bus Servo Adapter (A): 팔마다 하나, 팔 바로 뒤 (왼쪽 것은 보유)')
 @part('USB허브', '구매')
@@ -226,11 +224,7 @@ def _():
     p.sub('구멍', 'y', None, None, [('circle', TIP_X, zc, 8.4)])
     return fin(p, (TIP_X - TIP_D / 2, TIP_X + TIP_D / 2, SR_Y - TIP_W / 2, SR_Y + TIP_W / 2, zc - TIP_D / 2, zc + TIP_D / 2), '뒤 굴림 바퀴(지름 40, 폭 18): 넘어짐 막이의 M8 x 45 볼트에 끼워 헛돈다. 로봇이 뒤로 기울 때만 바닥에 닿는다')
 @part('전원스위치', '구매')
-def _(): return post('전원스위치', PANEL_HOLE_X, -35, PANEL[5], 30, 20, 23, C_MOTOR, 0.02, '둥근 전원 스위치 20 mm (주 릴레이를 켠다)')
-@part('전압계', '구매')
-def _(): return post('전압계', PANEL_HOLE_X, 0, PANEL[5], 20, 29, 33, C_MOTOR, 0.02, '둥근 전압계 29 mm (배터리 남은 양을 전압으로 본다)')
-@part('충전단자', '구매')
-def _(): return post('충전단자', PANEL_HOLE_X, 35, PANEL[5], 25, 16, 20, C_STEEL, 0.02, '충전 단자 GX16 2핀 (충전대 없이 충전기를 바로 꽂는 자리)')
+def _(): return post('전원스위치', PANEL_HOLE_X, 0, PANEL[5], 30, 20, 23, C_MOTOR, 0.02, '둥근 전원 스위치 20 mm (주 릴레이를 켠다)')
 
 @part('서보_STS3215', '구매')
 def _():
@@ -388,17 +382,15 @@ def _(): return hanger('배터리걸이_왼', 1)
 def _(): return hanger('배터리걸이_오른', -1)
 
 def deck(name, s):
-    p = P(name, True); x0, x1 = DK_X; z0, z1 = DK_Z; y0, y1 = ys(s, 0, DK_Y); fx, fy = FAN_XY; fan = s * fy > 0
+    p = P(name, True); x0, x1 = DK_X; z0, z1 = DK_Z; y0, y1 = ys(s, 0, DK_Y)
     p.box('판', x0, x1, y0, y1, z0, z1)
     ya, yb = ys(s, 115, DK_Y); p.box('앞받침', HG_X[1], x1, ya, yb, ZT, z0)
     p.sub('볼트구멍_M5', 'z', None, None, [('circle', x, s * y, 5.5) for x in DK_BOLT_X for y in SLOT_Y])
     grid = [(x0 + 10 + 20 * i, s * (15 + 20 * j)) for i in range(11) for j in range(5)]
-    if fan: grid = [(x, y) for x, y in grid if math.hypot(x - fx, y - fy) > 24]
     p.sub('부품구멍격자_M3', 'z', z0, z1, [('circle', x, y, 3.2) for x, y in grid], define=False)
     p.sub('전선구멍', 'z', z0, z1, [('slot', x1 - 10, s * 8, x1 - 10, s * 22, 12), ('slot', 0, s * 97, 0, s * 107, 12)])
-    if fan: p.sub('팬구멍', 'z', z0, z1, [('circle', fx, fy, 38)] + [('circle', fx + a, fy + b, 3.4) for a in (-16, 16) for b in (-16, 16)])
     p.fillet('모서리', 5, lambda a, b: along('z')(a, b) and near(abs(a[1]), DK_Y) and near(max(a[2], b[2]), z1) and near(a[0], x0))
-    return fin(p, (x0, x1, y0, y1, ZT, z1), '전장판: 전기 부품을 얹는 구멍 격자판' + (' (팬 40 mm 가 아래로 바람을 뺀다)' if fan else ''))
+    return fin(p, (x0, x1, y0, y1, ZT, z1), '전장판: 전기 부품을 얹는 구멍 격자판')
 @part('전장판_왼', '출력')
 def _(): return deck('전장판_왼', 1)
 @part('전장판_오른', '출력')
@@ -523,8 +515,8 @@ def _():
     p.cutbox('앞전선길', x1 - t - 1, x1 + 1, -22, 22, z0, z0 + 36, axis='x')
     p.sub('발볼트구멍_M5', 'z', z0, z0 + 4, [('circle', x, s * (y1 + 9), 5.5) for x in bx for s in (1, -1)])
     p.sub('발볼트머리자리', 'z', z0 + 4, z0 + 26, [('circle', x, s * (y1 + 9), 10.5) for x in bx for s in (1, -1)])
-    p.sub('패널구멍', 'z', z1 - t, z1, [('circle', PANEL_HOLE_X, -35, 20.2), ('circle', PANEL_HOLE_X, 0, 29.2), ('circle', PANEL_HOLE_X, 35, 16.2)])
-    return fin(p, (x0, x1, y0 - 18, y1 + 18, z0, z1), '조작판: 뒤 가로대 위에 M5 4개로 붙는다. 윗면에 전원 스위치, 전압계, 충전 단자. 배터리 선이 이 속으로 올라와 앞 구멍으로 전장 칸에 들어간다')
+    p.sub('패널구멍', 'z', z1 - t, z1, [('circle', PANEL_HOLE_X, 0, 20.2)])
+    return fin(p, (x0, x1, y0 - 18, y1 + 18, z0, z1), '조작판: 뒤 가로대 위에 M5 4개로 붙는다. 윗면에 전원 스위치. 배터리 선이 이 속으로 올라와 앞 구멍으로 전장 칸에 들어간다')
 
 @part('체인팔', '출력')
 def _():
