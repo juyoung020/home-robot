@@ -32,7 +32,7 @@ def profile(p, axis, a, b, cu, cv, wu, wv):
     cut += [('circle', cu - wu / 2 + 10 + 20 * i, cv - wv / 2 + 10 + 20 * j, 4.2) for i in range(nu) for j in range(nv)]
     p.sub('홈', axis, None, None, cut)
 
-KGM = {(20, 20): 0.50, (20, 40): 0.85, (20, 80): 1.60}     # 프로파일 1 m 무게(어림)
+KGM = {(20, 20): 0.50, (20, 40): 0.85}     # 프로파일 1 m 무게(어림)
 def prof_part(name, axis, a, b, cu, cv, wu, wv, expect):
     p = P(name, False); profile(p, axis, a, b, cu, cv, wu, wv)
     m = KGM[tuple(sorted((int(wu), int(wv))))] * abs(b - a) / 1000
@@ -41,18 +41,19 @@ def prof_part(name, axis, a, b, cu, cv, wu, wv, expect):
 ZM = (ZB + ZT) / 2
 @part('옆세로대_2040_L530', '구매')
 def _(): return prof_part('옆세로대_2040_L530', 'x', SR_X[0], SR_X[1], SR_Y, ZM, 40, 20, (SR_X[0], SR_X[1], SR_Y - 20, SR_Y + 20, ZB, ZT))
-@part('앞가로대_2080_L400', '구매')
-def _(): return prof_part('앞가로대_2080_L400', 'y', -FB_Y, FB_Y, (FB_X[0] + FB_X[1]) / 2, ZM, 80, 20, (FB_X[0], FB_X[1], -FB_Y, FB_Y, ZB, ZT))
-@part('기둥받침대_2080_L230', '구매')
-def _(): return prof_part('기둥받침대_2080_L230', 'y', -MB_Y, MB_Y, (MB_X[0] + MB_X[1]) / 2, ZM, 80, 20, (MB_X[0], MB_X[1], -MB_Y, MB_Y, ZB, ZT))
+# 폭 80 자리(앞 가로대, 기둥 받침대, 어깨 막대)는 2040 두 줄이다. 부품은 뒤쪽 줄 자리에 만들고 조립에서 x +40 으로 한 줄 더 넣는다
+@part('앞가로대_2040_L400', '구매')
+def _(): return prof_part('앞가로대_2040_L400', 'y', -FB_Y, FB_Y, FB_X[0] + 20, ZM, 40, 20, (FB_X[0], FB_X[0] + 40, -FB_Y, FB_Y, ZB, ZT))
+@part('기둥받침대_2040_L230', '구매')
+def _(): return prof_part('기둥받침대_2040_L230', 'y', -MB_Y, MB_Y, MB_X[0] + 20, ZM, 40, 20, (MB_X[0], MB_X[0] + 40, -MB_Y, MB_Y, ZB, ZT))
 @part('뒤가로대_2040_L230', '구매')
 def _(): return prof_part('뒤가로대_2040_L230', 'y', -MB_Y, MB_Y, (RB_X[0] + RB_X[1]) / 2, ZM, 40, 20, (RB_X[0], RB_X[1], -MB_Y, MB_Y, ZB, ZT))
 @part('축받침_2040_L80', '구매')
 def _(): return prof_part('축받침_2040_L80', 'x', AXS_X[0], AXS_X[1], SR_Y, ZB - AXS_H / 2, 40, 20, (AXS_X[0], AXS_X[1], SR_Y - 20, SR_Y + 20, ZB - AXS_H, ZB))
 @part('기둥_2040_L800', '구매')
 def _(): return prof_part('기둥_2040_L800', 'z', UP_Z[0], UP_Z[1], (UP_X[0] + UP_X[1]) / 2, UP_Y, 40, 20, (UP_X[0], UP_X[1], UP_Y - 10, UP_Y + 10, UP_Z[0], UP_Z[1]))
-@part('어깨막대_2080_L420', '구매')
-def _(): return prof_part('어깨막대_2080_L420', 'y', -BAR_Y, BAR_Y, (BAR_X[0] + BAR_X[1]) / 2, (BAR_Z[0] + BAR_Z[1]) / 2, 80, 20, (BAR_X[0], BAR_X[1], -BAR_Y, BAR_Y, BAR_Z[0], BAR_Z[1]))
+@part('어깨막대_2040_L420', '구매')
+def _(): return prof_part('어깨막대_2040_L420', 'y', -BAR_Y, BAR_Y, BAR_X[0] + 20, (BAR_Z[0] + BAR_Z[1]) / 2, 40, 20, (BAR_X[0], BAR_X[0] + 40, -BAR_Y, BAR_Y, BAR_Z[0], BAR_Z[1]))
 @part('카메라대_2020_L260', '구매')
 def _(): return prof_part('카메라대_2020_L260', 'z', MAST_Z[0], MAST_Z[1], (MAST_X[0] + MAST_X[1]) / 2, 0, 20, 20, (MAST_X[0], MAST_X[1], -10, 10, MAST_Z[0], MAST_Z[1]))
 
@@ -60,23 +61,23 @@ def _(): return prof_part('카메라대_2020_L260', 'z', MAST_Z[0], MAST_Z[1], (
 def _():
     p = P('축누름틀', True); zt = ZB - AXS_H - CLAMP_GAP; zc = RW - AXLE_FLAT - AXP_T; z0 = zc - CLAMP_H; y0, y1 = SR_Y - 19, SR_Y + 19     # 왼쪽. 오른쪽은 같은 부품
     p.box('몸', CLAMP_X[0], CLAMP_X[1], y0, y1, z0, zt)
-    p.cutbox('축길', -AXP_W / 2 - 1.4, AXP_W / 2 + 1.4, y0 - 1, y1 + 1, zc, zt + 1)          # 폭 20.8: 바닥에 강철 깔판이 깔리고 그 위에 축(지름 16)이 놓인다
+    p.cutbox('축길', -10.4, 10.4, y0 - 1, y1 + 1, zc, zt + 1)          # 폭 20.8: 바닥에 스테인리스 깔판(폭 15)이 깔리고 그 위에 축(지름 16)이 놓인다
     p.sub('볼트구멍_M5', 'z', z0, zt, [('circle', sx * CLAMP_BOLT_X, y, 5.5) for sx in (1, -1) for y in SLOT_Y])
     return fin(p, (CLAMP_X[0], CLAMP_X[1], y0, y1, z0, zt), '축 누름틀: 허브 모터 축을 밑에서 받쳐 M5 x 50 4개로 축 받침 밑면 홈에 당긴다. 축의 깎인 면이 축 받침(알루미늄)에 눌려 돌지 못한다. 속을 다 채워 뽑는다')
 
 @part('축깔판', '구매')
 def _():
     p = P('축깔판', False); zf = RW - AXLE_FLAT
-    p.box('판', -AXP_W / 2, AXP_W / 2, SR_Y - 19, SR_Y + 19, zf - AXP_T, zf)
+    p.box('판', -AXP_W / 2, AXP_W / 2, SR_Y - AXP_L / 2, SR_Y + AXP_L / 2, zf - AXP_T, zf)
     p.sub('구멍', 'z', None, None, [('circle', 0, y, 5.5) for y in SLOT_Y])
-    return p, p.finish(C_STEEL, mass=0.018, expect=(-AXP_W / 2, AXP_W / 2, SR_Y - 19, SR_Y + 19, zf - AXP_T, zf), props={'설명': '20 계열 일자 이음판 2구멍(강철, 38 x 18 x 4): 축의 아래 깎인 면과 누름틀 사이에 깔아 플라스틱이 패이지 않게 한다', '구분': '구매'})
+    return p, p.finish(C_STEEL, mass=0.012, expect=(-AXP_W / 2, AXP_W / 2, SR_Y - AXP_L / 2, SR_Y + AXP_L / 2, zf - AXP_T, zf), props={'설명': '20 계열 일자 이음판 2구멍(스테인리스, 35 x 15, 두께는 어림 3): 축의 아래 깎인 면과 누름틀 사이에 깔아 플라스틱이 패이지 않게 한다', '구분': '구매'})
 
 @part('이음판_2구멍', '구매')
 def _():
     p = P('이음판_2구멍', False); zc = ZB                       # 왼쪽 앞. 세로대 안쪽 면 홈과 축 받침 안쪽 면 홈을 잇는다
-    p.box('판', LINK_X - 9, LINK_X + 9, SR_Y - 24, SR_Y - 20, zc - 19, zc + 19, axis='y')
+    p.box('판', LINK_X - AXP_W / 2, LINK_X + AXP_W / 2, SR_Y - 20 - AXP_T, SR_Y - 20, zc - AXP_L / 2, zc + AXP_L / 2, axis='y')
     p.sub('구멍', 'y', None, None, [('circle', LINK_X, zc - 10, 5.5), ('circle', LINK_X, zc + 10, 5.5)])
-    return p, p.finish(C_ALU, mass=0.008, expect=(LINK_X - 9, LINK_X + 9, SR_Y - 24, SR_Y - 20, zc - 19, zc + 19), props={'설명': '20 계열 일자 이음판 2구멍(38 x 18 x 4, 구멍 간격 20, M5)', '구분': '구매'})
+    return p, p.finish(C_STEEL, mass=0.012, expect=(LINK_X - AXP_W / 2, LINK_X + AXP_W / 2, SR_Y - 20 - AXP_T, SR_Y - 20, zc - AXP_L / 2, zc + AXP_L / 2), props={'설명': '20 계열 일자 이음판 2구멍(스테인리스, 35 x 15, 구멍 간격 20, M5. 두께는 어림 3)', '구분': '구매'})
 
 @part('허브모터바퀴_8인치', '구매')
 def _():
@@ -217,13 +218,13 @@ def _(): return lump('끝스위치_위', SWT_BOX, C_MOTOR, 0.003, '지렛대 달
 @part('끝스위치_아래', '구매')
 def _(): return lump('끝스위치_아래', SWB_BOX, C_MOTOR, 0.003, '지렛대 달린 마이크로 스위치(20 x 10 x 6.4, 굴림 바퀴 없는 것): 어깨 막대 뒷면의 밑모서리가 맨 아래 바로 밑에서 스치며 민다(원점 잡기)')
 @part('충전대스위치', '구매')
-def _(): return lump('충전대스위치', (DOCK_X[0] + 8, DOCK_X[0] + 24, -14, 14, PIN_Z - 5, PIN_Z + 5), C_MOTOR, 0.01, '마이크로 스위치 15 A: 로봇 범퍼가 눌러야 충전 핀에 전기가 들어간다')
-@part('뒤롤러', '구매')
+def _(): return lump('충전대스위치', (DOCK_X[0] + SW_ROLL_X + 6.2, DOCK_X[0] + SW_ROLL_X + 6.2 + SW_BODY[0], SW_TOP_Y - SW_BODY[1], SW_TOP_Y, PIN_Z - SW_BODY[2] / 2, PIN_Z + SW_BODY[2] / 2), C_MOTOR, 0.02, '마이크로 스위치 V-156-1C25(15 A, 굴림 지렛대): 지렛대 면이 왼쪽 접점 볼트를 보고 눕는다. 볼트 꼬리의 캠이 굴림 바퀴를 밀어 올리면 접점에 전기가 들어간다')
+@part('뒤롤러', '출력')
 def _():
-    p = P('뒤롤러', False); zc = TIP_GAP + TIP_D / 2
+    p = P('뒤롤러', True); zc = TIP_GAP + TIP_D / 2
     p.add('몸', 'y', SR_Y - TIP_W / 2, SR_Y + TIP_W / 2, [('circle', TIP_X, zc, TIP_D)])
-    p.sub('구멍', 'y', None, None, [('circle', TIP_X, zc, 8)])
-    return p, p.finish(C_TIRE, mass=0.03, props={'설명': '우레탄 입힌 베어링 롤러 지름 40, 폭 18, 구멍 8 (M8 x 45 볼트가 축)', '구분': '구매'})
+    p.sub('구멍', 'y', None, None, [('circle', TIP_X, zc, 8.4)])
+    return fin(p, (TIP_X - TIP_D / 2, TIP_X + TIP_D / 2, SR_Y - TIP_W / 2, SR_Y + TIP_W / 2, zc - TIP_D / 2, zc + TIP_D / 2), '뒤 굴림 바퀴(지름 40, 폭 18): 넘어짐 막이의 M8 x 45 볼트에 끼워 헛돈다. 로봇이 뒤로 기울 때만 바닥에 닿는다')
 @part('전원스위치', '구매')
 def _(): return post('전원스위치', PANEL_HOLE_X, -35, PANEL[5], 30, 20, 23, C_MOTOR, 0.02, '둥근 전원 스위치 20 mm (주 릴레이를 켠다)')
 @part('전압계', '구매')
@@ -281,12 +282,19 @@ def _():
 
 @part('충전핀', '구매')
 def _():
-    p = P('충전핀', False)
-    p.add('핀', 'x', BUMP[1], BUMP[1] + 20, [('circle', PIN_Y, PIN_Z, 6)])
-    return p, p.finish(C_BRASS, mass=0.005, props={'설명': '스프링 접점 핀 지름 6 (10 A)', '구분': '구매'})
+    p = P('충전핀', False); x0 = BUMP[1] + ROD_PROUD                                   # 충전 자세: 머리가 범퍼의 접점 볼트에 닿아 있다
+    p.add('머리', 'x', x0, x0 + CPIN_HEAD, [('circle', PIN_Y, PIN_Z, 9.5)])
+    p.add('몸', 'x', x0 + CPIN_HEAD, x0 + CPIN_HEAD + CPIN_L, [('circle', PIN_Y, PIN_Z, 5)])
+    return p, p.finish(C_BRASS, mass=0.009, props={'설명': '충전대 접점: 황동 M5 x 50 둥근 머리 볼트. 머리 밑에 압축 스프링(선지름 0.5, 바깥지름 8, 길이 20), 뒤에 너트 2개로 선 단자를 조인다', '구분': '구매'})
+@part('접점볼트', '구매')
+def _():
+    p = P('접점볼트', False); x = BUMP[1] - ROD_IN
+    p.add('머리', 'y', BUMP[3], BUMP[3] + CPIN_HEAD, [('circle', x, PIN_Z, 9.5)])
+    p.add('몸', 'y', BUMP[3] - ROD_L, BUMP[3], [('circle', x, PIN_Z, ROD_D)])
+    return p, p.finish(C_BRASS, mass=0.009, props={'설명': '범퍼 접점: 황동 M5 x 50 둥근 머리 볼트. 범퍼 끝에서 가로로 넣고 안쪽 끝에 선 단자와 너트를 조인다', '구분': '구매'})
 
 # ================= 출력 부품 (검은 PLA) =================
-PETG = {'승강모터받침', '축누름틀', '넘어짐막이', '배터리걸이_왼', '배터리걸이_오른', '배터리막이', '체인팔', '너트받침', '기둥머리'}   # 열·충격·오래 눌리는 힘을 받는 부품. 나머지는 PLA
+PETG = {'승강모터받침', '축누름틀', '넘어짐막이', '뒤롤러', '배터리걸이_왼', '배터리걸이_오른', '배터리막이', '체인팔', '너트받침', '기둥머리'}   # 열·충격·오래 눌리는 힘을 받는 부품. 나머지는 PLA
 FILL = {'이동판': 0.8, '축누름틀': 1.0}          # 촘촘히 뽑는 부품(벽 6겹·속 60 %, 속 100 %). 나머지는 0.6(벽 4겹·속 25 % 쯤)
 def fin(p, expect, desc, **kw):
     mat = 'PETG' if p.name in PETG else 'PLA'; fill = FILL.get(p.name, 0.6)          # fill: 속을 다 채운 부피에 대한 실제 무게 비
@@ -411,7 +419,7 @@ def cover(name, s):
     ya, yb = ys(s, 0, 22); p.cutbox('뒤전선길', x0 - 1, x0 + t + 1, ya, yb, z0, z0 + 28, axis='x')
     p.fillet('세로모서리', 6, lambda a, b: along('z')(a, b) and near(abs(a[1]), yo) and near(abs(a[2] - b[2]), z1 - z0))
     y0, y1 = ys(s, 0, yo + 5.8)
-    return fin(p, (x0 - 3.8, x1, y0, y1, ZB + 2, z1), '뒤 덮개: 전기 부품을 덮고 윗면에 바구니를 얹는다. 뒤는 갈고리를 전장판 밑에 걸고, 앞은 옆 귀를 세로대 바깥 홈에 노브 볼트 1개로 잠근다')
+    return fin(p, (x0 - 3.8, x1, y0, y1, ZB + 2, z1), '뒤 덮개: 전기 부품을 덮고 윗면에 바구니를 얹는다. 뒤는 갈고리를 전장판 밑에 걸고, 앞은 옆 귀를 세로대 바깥 홈에 M5 볼트 1개로 잠근다')
 @part('뒤덮개_왼', '출력')
 def _(): return cover('뒤덮개_왼', 1)
 @part('뒤덮개_오른', '출력')
@@ -419,14 +427,15 @@ def _(): return cover('뒤덮개_오른', -1)
 
 @part('앞범퍼', '출력')
 def _():
-    p = P('앞범퍼', True); xa, xb, ya, yb, z0, z1 = BUMP; pw, ph = PAD_W / 2 + 0.25, PAD_H / 2 + 0.25
+    p = P('앞범퍼', True); xa, xb, ya, yb, z0, z1 = BUMP; n0, n1 = ROD_NUT_Y
     p.box('몸', xa, xb, ya, yb, z0, z1, axis='x')
     p.sub('가로대볼트구멍_M5', 'x', xa, xb, [('circle', s * 70, ZM, 5.5) for s in (1, -1)])
     p.sub('볼트머리자리', 'x', xb - 5.5, xb, [('circle', s * 70, ZM, 9.5) for s in (1, -1)])
-    p.sub('접점판자리', 'x', xb - PAD_T - 0.2, xb, [('rect', s * PIN_Y - pw, s * PIN_Y + pw, PIN_Z - ph, PIN_Z + ph) for s in (1, -1)])
-    p.sub('접점볼트구멍_M4', 'x', xa, xb, [('circle', s * PIN_Y, PIN_Z, 4.3) for s in (1, -1)])
-    p.fillet('앞모서리', 5, lambda a, b: along('z')(a, b) and near(a[0], xb) and near(abs(a[1]), yb))
-    return fin(p, BUMP, '앞 범퍼: 앞 가로대 앞면 홈에 M5 2개로 붙고 황동 충전 접점판(40 x 20 x 1) 2장을 문다')
+    p.fillet('앞모서리', 2, lambda a, b: along('z')(a, b) and near(a[0], xb) and near(abs(a[1]), yb))
+    p.sub('너트자리', 'x', xa, xb, [('rect', min(s * n0, s * n1), max(s * n0, s * n1), PIN_Z - 8, PIN_Z + 8) for s in (1, -1)])
+    p.sub('접점홈_왼', 'y', n1, yb, [('circle', xb - ROD_IN, PIN_Z, ROD_D + 0.4)])       # 앞이 열린 둥근 홈: 볼트를 범퍼 끝에서 밀어 넣는다
+    p.sub('접점홈_오른', 'y', ya, -n1, [('circle', xb - ROD_IN, PIN_Z, ROD_D + 0.4)])
+    return fin(p, BUMP, '앞 범퍼: 앞 가로대 앞면 홈에 M5 2개로 붙는다. 충전 접점인 황동 M5 x 50 볼트 2개가 양 끝에서 가로로 들어가 앞으로 1 mm 나온다')
 
 @part('카메라머리받침', '출력')
 def _():
@@ -457,16 +466,34 @@ def _():
 
 @part('충전대', '출력')
 def _():
-    p = P('충전대', True); xf, xw = DOCK_X; xm = xw - 8
-    p.add('몸', 'z', 0, 180, [('poly', [(xf, -DOCK_NOSE_Y), (xf, DOCK_NOSE_Y), (xm, DOCK_NOSE_Y), (xm, DOCK_WING_Y), (xw, DOCK_WING_Y), (xw, -DOCK_WING_Y), (xm, -DOCK_WING_Y), (xm, -DOCK_NOSE_Y)])])
+    p = P('충전대', True); xf, xw = DOCK_X; xm = xw - 8; sl, sh, st = SW_BODY; zs = PIN_Z - st / 2; lo, hi, zw = DOCK_LOW_Y, DOCK_NOSE_Y, DOCK_STEP_Z; zf = zw + 1
+    nose = lambda w: [(xf, -w), (xf, w), (xm, w), (xm, DOCK_WING_Y), (xw, DOCK_WING_Y), (xw, -DOCK_WING_Y), (xm, -DOCK_WING_Y), (xm, -w)]
+    p.add('몸', 'z', 0, 180, [('poly', nose(lo))])                                            # 아래쪽 코는 좁다: 앞 캐스터 바퀴가 도는 자리를 비운다
+    p.add('윗몸', 'z', zw, 180, [('poly', nose(hi))])                                         # 접점 높이의 코는 넓다
+    for s in (1, -1): p.add('받침살_' + ('왼' if s > 0 else '오른'), 'x', xf, xm, [('poly', [(s * lo, zw - (hi - lo)), (s * hi, zw), (s * lo, zw)])])   # 넓은 코 밑의 45 도 살(받침 없이 뽑힌다)
     p.box('표지판', xw - 6, xw, -60, 60, 180, 240, axis='x')
-    p.cutbox('속', xf + 8, xw - 6, -DOCK_NOSE_Y + 4, DOCK_NOSE_Y - 4, 4, 181)                      # 위가 열린 통: 선을 위로 빼고 받침 없이 뽑힌다
-    p.sub('핀구멍', 'x', xf, xf + 8, [('circle', PIN_Y, PIN_Z, 6.2), ('circle', -PIN_Y, PIN_Z, 6.2)])
-    p.sub('스위치구멍', 'x', xf, xf + 8, [('rect', -7, 7, PIN_Z - 4, PIN_Z + 4)])                    # 로봇 범퍼가 누르는 스위치의 지렛대가 나온다
-    p.sub('벽나사구멍', 'x', xm, xw, [('circle', s * 75, z, 4.5) for s in (1, -1) for z in (40, 140)])
-    p.fillet('앞모서리', 6, lambda a, b: along('z')(a, b) and near(a[0], xf))
-    p.fillet('날개모서리', 3, lambda a, b: along('z')(a, b) and near(abs(a[1]), 100) and near(a[0], xm))
-    return fin(p, (xf, xw, -100, 100, 0, 240), '충전대: 벽에 나사 4개로 붙고, 로봇 앞 범퍼의 접점판에 스프링 핀 2개를 댄다. 표지판에 위치 표식을 붙인다')
+    p.cutbox('속', xf + 8, xw - 6, -lo + 4, lo - 4, 4, 181)                                    # 위가 열린 통: 선을 위로 빼고 받침 없이 뽑힌다
+    for s in (1, -1): p.cutbox('윗속_' + ('왼' if s > 0 else '오른'), xf + 8, xw - 6, min(s * (lo - 5), s * (hi - 4)), max(s * (lo - 5), s * (hi - 4)), zf, 181)
+    for s, nm in ((1, '왼'), (-1, '오른')):       # 접점 볼트 안내: 앞벽 8 에 속 기둥을 더해 길이 14. 기둥 밑은 45 도라 받침 없이 뽑힌다
+        p.add('핀안내_' + nm, 'y', s * PIN_Y - 7, s * PIN_Y + 7, [('poly', [(xf + 7, PIN_Z - 8 - (CPIN_GUIDE - 7)), (xf + CPIN_GUIDE, PIN_Z - 8), (xf + CPIN_GUIDE, PIN_Z + 8), (xf + 7, PIN_Z + 8)])])
+    x0 = xf + SW_ROLL_X + 4                                                                    # 스위치대: 바닥에서 올라온 기둥. 윗면에 스위치를 눕혀(지렛대 면이 왼쪽 접점 볼트를 본다) M3 2개로 조인다
+    p.box('스위치대', x0, xw - 5, SW_TOP_Y - sh - 3, lo - 2, 3, zs)
+    p.sub('핀구멍', 'x', xf, xf + CPIN_GUIDE, [('circle', PIN_Y, PIN_Z, 5.6), ('circle', -PIN_Y, PIN_Z, 5.6)])
+    p.sub('스프링자리', 'x', xf, xf + 5, [('circle', PIN_Y, PIN_Z, 9.0), ('circle', -PIN_Y, PIN_Z, 9.0)])
+    yh = SW_TOP_Y - 10.3                                                                       # 스위치 구멍 줄. 긴 구멍으로 좌우 8 을 옮겨 눌리는 깊이를 맞춘다
+    p.sub('스위치긴구멍', 'z', zs - 9, zs, [('rect', xf + SW_ROLL_X + 6.2 + 2.8 + k * 22.2 - 1.3, xf + SW_ROLL_X + 6.2 + 2.8 + k * 22.2 + 1.3, yh - 4, yh + 4) for k in (0, 1)])
+    p.sub('벽나사구멍', 'x', xm, xw, [('circle', s * 76, 40, 4.5) for s in (1, -1)] + [('circle', s * (hi + DOCK_WING_Y) / 2, 140, 4.5) for s in (1, -1)])
+    p.fillet('앞모서리', 6, lambda a, b: along('z')(a, b) and near(a[0], xf) and near(abs(a[1]), lo) and min(a[2], b[2]) < 1)
+    p.fillet('날개모서리', 3, lambda a, b: along('z')(a, b) and near(abs(a[1]), DOCK_WING_Y) and near(a[0], xm))
+    return fin(p, (xf, xw, -DOCK_WING_Y, DOCK_WING_Y, 0, 240), '충전대: 벽에 나사 4개로 붙고, 스프링으로 미는 황동 M5 볼트 2개를 로봇 앞 범퍼의 접점 볼트에 댄다. 왼쪽 볼트가 밀려 들어오면 꼬리의 캠이 스위치의 굴림 바퀴를 밀어 올린다. 아래쪽 코는 좁아 앞 캐스터가 도는 자리를 비운다. 표지판에 위치 표식을 붙인다')
+
+@part('스위치캠', '출력')
+def _():
+    p = P('스위치캠', True); xa = DOCK_X[0] + CAM_X0 + (CPIN_FREE + ROD_PROUD - (DOCK_X[0] - BUMP[1])); xb = xa + CAM_L        # 충전 자세(볼트가 6 들어온 자리)
+    p.add('몸', 'x', xa, xb, [('circle', PIN_Y, PIN_Z, CAM_D)])
+    p.sub('구멍_M5', 'x', None, None, [('circle', PIN_Y, PIN_Z, 5.3)])
+    p.chamfer_circle('비탈', CAM_C, lambda c, r: near(c[0], xb, 0.01) and near(r, CAM_D / 2, 0.01))
+    return fin(p, (xa, xb, PIN_Y - CAM_D / 2, PIN_Y + CAM_D / 2, PIN_Z - CAM_D / 2, PIN_Z + CAM_D / 2), '스위치 캠: 충전대 왼쪽 접점 볼트의 꼬리에 M5 너트 2개로 문다. 볼트가 밀려 들어오면 비탈이 스위치의 굴림 바퀴를 밀어 올린다')
 
 @part('넘어짐막이', '출력')
 def _():
@@ -483,8 +510,8 @@ def _():
     p = P('배터리막이', True); x0, x1 = STOP_X; zt = ZB
     prof = [(x0, zt - 8), (x0, zt), (x1, zt), (x1, 60), (x1 - 6, 60), (x1 - 6, zt - 14), (x1 - 12, zt - 8)]
     p.add('몸', 'y', -50, 50, [('poly', prof)])
-    p.sub('노브볼트구멍_M5', 'z', zt - 8, zt, [('circle', RB_X[0] + 30, y, 5.5) for y in (-30, 30)])
-    return fin(p, (x0, x1, -50, 50, 60, zt), '배터리 막이: 뒤 가로대 밑면에 노브 볼트 2개로 붙어 배터리가 뒤로 빠지지 않게 막는다. 이것만 빼면 배터리가 뒤로 나온다')
+    p.sub('막이볼트구멍_M5', 'z', zt - 8, zt, [('circle', RB_X[0] + 30, y, 5.5) for y in (-30, 30)])
+    return fin(p, (x0, x1, -50, 50, 60, zt), '배터리 막이: 뒤 가로대 밑면에 M5 볼트 2개로 붙어 배터리가 뒤로 빠지지 않게 막는다. 이것만 빼면 배터리가 뒤로 나온다')
 
 @part('조작판', '출력')
 def _():

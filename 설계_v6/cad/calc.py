@@ -51,7 +51,7 @@ fw = 2 * math.sqrt((AXLE_D / 2) ** 2 - AXLE_FLAT ** 2); Fc = 4 * 750.0          
 Zc = (2 * 19) * CLAMP_H ** 2 / 6; sp = lambda F: F * 2 * CLAMP_BOLT_X / 4 / Zc          # 누름틀(폭 38, 축 밑 두께 CLAMP_H)의 굽힘 응력 MPa
 P(f'  축 고정: 축의 깎인 면(폭 {fw:.1f} mm)이 축 받침(알루미늄) 밑면에, 아래 깎인 면이 강철 깔판에 닿는다. 누름틀(PETG 출력, 축 밑 두께 {CLAMP_H:.0f})을 M5 4개로 0.75 N*m 씩 조이면 누르는 힘 약 {Fc / 1000:.0f} kN')
 P(f'   돌림: 면이 들뜨기 시작하는 토크 {Fc * fw / 2 / 1000:.0f} N*m (전류 제한 10 A 의 6 N*m 의 {Fc * fw / 2 / 1000 / 6:.1f}배). 그보다 큰 순간 토크 15 N*m 에서는 벌리는 힘 {15 / (fw / 2000) / 1000:.1f} kN 을 누름틀과 볼트가 받는다')
-P(f'   누름틀 굽힘 응력: 조임 힘에 {sp(Fc):.1f} MPa, 순간 토크에 {sp(15 / (fw / 2000)):.1f} MPa (출력물은 오래 걸리는 힘 10 MPa 아래, 순간 힘 30 MPa 아래로 잡는다). 깔판이 틀을 누르는 압력 {Fc / (AXP_W * 38):.1f} MPa')
+P(f'   누름틀 굽힘 응력: 조임 힘에 {sp(Fc):.1f} MPa, 순간 토크에 {sp(15 / (fw / 2000)):.1f} MPa (출력물은 오래 걸리는 힘 10 MPa 아래, 순간 힘 30 MPa 아래로 잡는다). 깔판이 틀을 누르는 압력 {Fc / (AXP_W * AXP_L):.1f} MPa')
 P('   틀이 눌려 조임이 풀리는 것은 스프링 와셔가 받아 주고, 처음 한 달 뒤 한 번 다시 조인다. 볼트가 풀려도 축은 틀의 홈 안에 있어 빠지지 않는다')
 P(f'  배터리: 12.8 V x 20 Ah = 256 Wh')
 P(f'  달려와서 넘기: 속도 0.3 m/s 의 운동 에너지 {0.5 * m * 0.09:.2f} J, 0.5 m/s {0.5 * m * 0.25:.2f} J. 앞쪽을 20 mm 드는 데 {m * (cr[0] / (CAS_X - CAS_OFF)) * g * 0.02:.2f} J (모터가 미는 일은 따로 더해짐)')
@@ -73,7 +73,8 @@ def world(it, dz=0.0):
     lo = [min(p[i] for p in pts) for i in range(3)]; hi = [max(p[i] for p in pts) for i in range(3)]
     return (lo[0], hi[0], lo[1], hi[1], lo[2] + dz, hi[2] + dz)
 xf, xw = DOCK_X
-dock = (('충전대', (xf, xw, -DOCK_NOSE_Y, DOCK_NOSE_Y, 0, 180)), ('벽판', (xw - 8, xw, -DOCK_WING_Y, DOCK_WING_Y, 0, 180)), ('표지판', (xw - 6, xw, -60, 60, 180, 240)), ('벽', (xw, xw + 500, -2000, 2000, 0, 3000)))
+zg = DOCK_STEP_Z - (DOCK_NOSE_Y - DOCK_LOW_Y)          # 넓은 코 밑 45 도 살이 시작하는 높이
+dock = (('충전대 아래', (xf, xw, -DOCK_LOW_Y, DOCK_LOW_Y, 0, zg)), ('충전대 위', (xf, xw, -DOCK_NOSE_Y, DOCK_NOSE_Y, zg, 180)), ('벽판', (xw - 8, xw, -DOCK_WING_Y, DOCK_WING_Y, 0, 180)), ('표지판', (xw - 6, xw, -60, 60, 180, 240)), ('벽', (xw, xw + 500, -2000, 2000, 0, 3000)))
 def gap(a, b):          # 두 상자 사이 틈(겹치면 음수)
     return max(max(a[2 * i] - b[2 * i + 1], b[2 * i] - a[2 * i + 1]) for i in range(3))
 for h in (H_LOW, H_HIGH):
@@ -81,6 +82,9 @@ for h in (H_LOW, H_HIGH):
     hit = [(n, dn) for n, b in boxes for dn, d in dock if gap(b, d) < -0.01]
     near = sorted(((gap(b, d), n, dn) for n, b in boxes for dn, d in dock))[:4]
     P(f'  승강 {h:.0f}: 부품 {len(boxes)}개, 충전대·벽에 겹치는 것 {hit if hit else "없음"}. 가장 가까운 곳: ' + ', '.join(f'{n} ~ {dn} {gp:.0f} mm' for gp, n, dn in near))
-rs = CAS_OFF + 50; best = min((math.hypot(max(xf - (CAS_X + rs * math.cos(t)), 0), max(abs(CAS_Y - rs * math.sin(t)) - DOCK_NOSE_Y, 0)), t) for t in [i * math.pi / 180 for i in range(360)])
-P(f'  앞 캐스터가 한 바퀴 돌 때(반지름 {rs:.0f}) 충전대까지 가장 가까운 틈 {best[0]:.0f} mm')
+def cas_gap(w, r):          # 캐스터 회전축에서 코 모서리(앞면 xf, 반폭 w)까지 거리 - 그 높이의 바퀴 회전 반지름
+    return math.hypot(max(xf - CAS_X, 0), max(CAS_Y - w, 0)) - r
+low = cas_gap(DOCK_LOW_Y, CAS_OFF + CAS_D / 2)
+mid = min(cas_gap(DOCK_LOW_Y + (z - zg), math.hypot(CAS_OFF + math.sqrt(max((CAS_D / 2) ** 2 - (z - CAS_D / 2) ** 2, 0)), CAS_W / 2)) for z in [zg + 0.5 * i for i in range(int((min(DOCK_STEP_Z, CAS_D) - zg) * 2) + 1)])
+P(f'  앞 캐스터가 한 바퀴 돌 때 충전대까지 가장 가까운 틈: 아래쪽 코(반폭 {DOCK_LOW_Y:.0f}) {low:.0f} mm, 45 도 살(높이 {zg:.0f}~{DOCK_STEP_Z:.0f}) {mid:.0f} mm. 넓은 코(높이 {DOCK_STEP_Z:.0f} 위)는 바퀴(높이 {CAS_D:.0f}) 위다')
 open(os.path.join(OUT, '계산.txt'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')

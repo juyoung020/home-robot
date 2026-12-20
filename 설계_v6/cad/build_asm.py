@@ -137,7 +137,9 @@ def build_carriage(A=None):
     a.add('이동판')
     for i, (sy, zc) in enumerate(((1, BLK_Z[0]), (1, BLK_Z[1]), (-1, BLK_Z[0]), (-1, BLK_Z[1]))):
         a.add('블록_MGN12H', (0, 0 if sy > 0 else -2 * UP_Y, zc - BLK_Z[0]), label=f'블록{i + 1}')
-    a.add('너트받침'); a.add('나사너트_T8'); a.add('어깨막대_2080_L420')
+    a.add('너트받침'); a.add('나사너트_T8')
+    for k, tag in enumerate(('뒤', '앞')): a.add('어깨막대_2040_L420', (40 * k, 0, 0), label='어깨막대_' + tag)      # 2040 두 줄. 이음매 x = BAR_X[0] + 40
+    # 두 줄을 잇는 것: 팔 받침 2개(받침마다 M5 8개가 두 줄의 윗면 홈 4줄에 물린다). 뒤 줄은 이동판과 세로 살에 조인다
     for sy, nm in ((1, '왼'), (-1, '오른')):       # 세로 살과 살 밑동 이음쇠 3개: 살 옆면 홈(세로)과 막대 윗면 홈(가로)에 물린다
         a.add('이동부살_2040_L160', (0, 0 if sy > 0 else -2 * RIB_Y, 0), label='살_' + nm)
         for k, bx in enumerate(RIB_BKT_IN):
@@ -158,7 +160,9 @@ def build_carriage(A=None):
 
 def build_robot(A=None):
     a = (A or Asm)('로봇_v6'); zm = (ZB + ZT) / 2
-    a.add('앞가로대_2080_L400'); a.add('기둥받침대_2080_L230'); a.add('뒤가로대_2040_L230')
+    for k, tag in enumerate(('뒤', '앞')):           # 폭 80 자리는 2040 두 줄
+        a.add('앞가로대_2040_L400', (40 * k, 0, 0), label='앞가로대_' + tag); a.add('기둥받침대_2040_L230', (40 * k, 0, 0), label='기둥받침대_' + tag)
+    a.add('뒤가로대_2040_L230')
     for sy, nm in ((1, '왼'), (-1, '오른')):
         d = 0 if sy > 0 else 1; ty = (0, -2 * SR_Y * d, 0)
         a.add('옆세로대_2040_L530', ty, label='옆세로대_' + nm)
@@ -172,7 +176,7 @@ def build_robot(A=None):
         a.add('허브모터바퀴_8인치', (0, 0, 0), I3 if sy > 0 else RZ180, label='구동바퀴_' + nm)
         a.add('축받침_2040_L80', ty, label='축받침_' + nm); a.add('축누름틀', ty, label='축누름틀_' + nm); a.add('축깔판', ty, label='축깔판_' + nm)
         for j, tag in enumerate(('앞', '뒤')):
-            a.add('이음판_2구멍', (-2 * LINK_X * j, -(2 * SR_Y - 44) * d, 0), label=f'축받침이음판_{nm}{tag}')
+            a.add('이음판_2구멍', (-2 * LINK_X * j, -(2 * SR_Y - 40 - AXP_T) * d, 0), label=f'축받침이음판_{nm}{tag}')
         a.add('넘어짐막이', ty, label='넘어짐막이_' + nm); a.add('뒤롤러', ty, label='뒤롤러_' + nm)
         a.add('캐스터_100', (0, -2 * CAS_Y * d, 0), label='캐스터_' + nm)
         # 기둥, 레일, 기둥 밑동 이음쇠(뒤 1 + 바깥 2)
@@ -187,6 +191,7 @@ def build_robot(A=None):
               '스위치받침', '끝스위치_아래', '케이블체인_10x15', '배터리_12V20Ah', '배터리막이', '컴퓨터_Pi5_NPU', '구동보드_2축', '강압기_12V', '강압기_5V', '승압기_24V', '제동저항',
               '퓨즈릴레이', '관성센서', '팬_4010', '조작판', '전원스위치', '전압계', '충전단자', '바구니', '앞범퍼'):
         a.add(p)
+    a.add('접점볼트', label='접점볼트_왼'); a.add('접점볼트', (2 * (BUMP[1] - ROD_IN), 0, 0), RZ180, label='접점볼트_오른')
     a.add('축칼라_8', (0, 0, -15.5), label='축칼라_아래')          # 베어링 안 고리 밑에서 나사가 위로 들리지 않게 막는다(사이에 심 와셔 0.5)
     a.add('이동부', (0, 0, H_LOW), label='승강높이', path=os.path.join(ASM, '이동부.SLDASM'))
     r = a.finish(); a.close(); return r
@@ -194,7 +199,7 @@ def build_robot(A=None):
 
 def build_dock(A=None):
     a = (A or Asm)('충전대_조립')
-    a.add('충전대'); a.add('충전핀', label='충전핀_왼'); a.add('충전핀', (0, -2 * PIN_Y, 0), label='충전핀_오른'); a.add('충전대스위치')
+    a.add('충전대'); a.add('충전핀', label='충전핀_왼'); a.add('충전핀', (0, -2 * PIN_Y, 0), label='충전핀_오른'); a.add('충전대스위치'); a.add('스위치캠')
     r = a.finish(); a.close(); return r
 
 

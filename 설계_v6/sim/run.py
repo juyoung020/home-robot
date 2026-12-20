@@ -124,17 +124,17 @@ def dock():
     rows = []; xf = 1.2          # 충전대 앞면(범퍼가 닿는 면) x
     def one(dy, yaw, record=None):
         def world(sp):
-            S.box(sp, '충전대', xf * 1000, xf * 1000 + (DOCK_X[1] - DOCK_X[0]) - 8, -DOCK_NOSE_Y, DOCK_NOSE_Y, 0, 180, rgba=(.1, .1, .1, 1)); S.box(sp, '벽', xf * 1000 + (DOCK_X[1] - DOCK_X[0]), xf * 1000 + 300, -1500, 1500, 0, 1200, rgba=(.85, .85, .8, 1))
+            zg = DOCK_STEP_Z - (DOCK_NOSE_Y - DOCK_LOW_Y); S.box(sp, '충전대', xf * 1000, xf * 1000 + (DOCK_X[1] - DOCK_X[0]) - 8, -DOCK_LOW_Y, DOCK_LOW_Y, 0, zg, rgba=(.1, .1, .1, 1)); S.box(sp, '충전대_위', xf * 1000, xf * 1000 + (DOCK_X[1] - DOCK_X[0]) - 8, -DOCK_NOSE_Y, DOCK_NOSE_Y, zg, 180, rgba=(.1, .1, .1, 1)); S.box(sp, '벽', xf * 1000 + (DOCK_X[1] - DOCK_X[0]), xf * 1000 + 300, -1500, 1500, 0, 1200, rgba=(.85, .85, .8, 1))
         s = S.Sim(video=record, world=world); x0 = xf - BUMP[1] * MM - (0.06 if yaw else 0.5)          # 비뚤어짐은 닿기 직전의 자세로 본다(멀리서부터 비뚤면 옆으로도 흘러간다)
         s.d.qpos[0:2] = (x0, dy * MM); s.d.qpos[3:7] = (math.cos(math.radians(yaw) / 2), 0, 0, math.sin(math.radians(yaw) / 2)); mujoco.mj_forward(s.m, s.d); s.step(0.3); w = Watch(); t = 0.0
         while t < 15:
             s.go(0.1, 0, 0.05, accel=0.5, watch=w); t += 0.05
             if any('충전대' in a + b for a, b in s.touches()) and abs(s.speed()) < 0.01: break
         s.go(0.02, 0, 1.0); x, y, th, p, r = s.pose(); R = s.d.xmat[s.base].reshape(3, 3); o = s.d.xpos[s.base]; ok = True; gaps = []
-        for sy in (1, -1):          # 충전대의 핀 끝(벽에 고정)을 로봇 좌표로 옮겨 접점판 안에 드는지 본다
+        for sy in (1, -1):          # 충전대의 접점 볼트(벽에 고정)를 로봇 좌표로 옮겨, 범퍼에 가로로 누운 접점 볼트의 드러난 길이 안에 드는지 본다
             pin = R.T @ (np.array([xf, sy * PIN_Y * MM, PIN_Z * MM]) - o); gaps.append(1000 * (pin[0] - BUMP[1] * MM))
-            if abs(pin[1] - sy * PIN_Y * MM) > (PAD_W / 2 - 3) * MM or abs(pin[2] - PIN_Z * MM) > (PAD_H / 2 - 3) * MM: ok = False
-        if max(gaps) > 4.0: ok = False          # 스프링 핀이 눌리는 길이 4 mm 안에 두 핀이 다 닿아야 한다
+            if abs(pin[1] - sy * (BUMP[3] + ROD_NUT_Y[1]) / 2 * MM) > ((BUMP[3] - ROD_NUT_Y[1]) / 2 - 5) * MM or abs(pin[2] - PIN_Z * MM) > (ROD_D / 2 + 2) * MM: ok = False
+        if max(gaps) > CPIN_FREE + ROD_PROUD - 3: ok = False          # 스프링이 미는 볼트 머리는 충전대 앞면에서 15 까지 나온다. 3 mm 넘게 눌려야 닿은 것으로 친다
         s.close(); return dict(옆으로_빗나감_mm=dy, 비뚤어짐_도=yaw, 접점_맞음=ok, 왼핀_틈_mm=round(gaps[0], 1), 오른핀_틈_mm=round(gaps[1], 1), 멈춘_방향_도=round(th, 1), 닿은곳=[t_ for t_ in s.touches() if '충전대' in t_[0] + t_[1] or '벽' in t_[0] + t_[1]][:3])
     for dy in (0, 5, 10, 15, 20, 30, 50): rows.append(one(dy, 0))
     for yaw in (1, 2, 3, 4, 6, 10): rows.append(one(0, yaw))

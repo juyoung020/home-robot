@@ -210,6 +210,23 @@ class Part:
         if f is None: self.note(f'{name}: 모따기 실패(모서리 {n})'); self.m.ClearSelection2(True); return None
         f.Name = name; return f
 
+    def chamfer_circle(self, name, d, pred):
+        """pred(중심(로봇 좌표 mm), 반지름 mm) 가 참인 둥근 모서리(닫힌 원)를 45 도, 거리 d 로 깎는다"""
+        self.m.ClearSelection2(True); n = 0
+        for b in self.m.GetBodies2(0, True):
+            for e in call(b, 'GetEdges'):
+                if call(e, 'GetStartVertex') is not None: continue
+                c = call(e, 'GetCurve')
+                if c is None or not call(c, 'IsCircle'): continue
+                cp = call(c, 'CircleParams')
+                if pred(s2r(cp[0:3]), cp[6] * 1e3):
+                    sd = call(self.m.SelectionManager, 'CreateSelectData'); sd.Mark = 0
+                    e.Select4(True, sd); n += 1
+        if n == 0: self.note(f'{name}: 고른 모서리 없음'); return None
+        f = self.fm.InsertFeatureChamfer(4, 1, d * MM, math.radians(45), 0, 0, 0, 0)
+        if f is None: self.note(f'{name}: 모따기 실패(모서리 {n})'); self.m.ClearSelection2(True); return None
+        f.Name = name; self.log.append(f'{name}: 둥근 모서리 {n} 개 C{d}'); return f
+
     # ---- 물성·저장 ----
     def volume(self):
         st = VARIANT(pythoncom.VT_BYREF | pythoncom.VT_I4, 0)
