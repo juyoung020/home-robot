@@ -61,7 +61,7 @@ def _(): return prof_part('카메라대_2020_L260', 'z', MAST_Z[0], MAST_Z[1], (
 def _():
     p = P('축누름틀', True); zt = ZB - AXS_H - CLAMP_GAP; zc = RW - AXLE_FLAT - AXP_T; z0 = zc - CLAMP_H; y0, y1 = SR_Y - 19, SR_Y + 19     # 왼쪽. 오른쪽은 같은 부품
     p.box('몸', CLAMP_X[0], CLAMP_X[1], y0, y1, z0, zt)
-    p.cutbox('축길', -10.4, 10.4, y0 - 1, y1 + 1, zc, zt + 1)          # 폭 20.8: 바닥에 스테인리스 깔판(폭 15)이 깔리고 그 위에 축(지름 16)이 놓인다
+    p.cutbox('축길', -10.4, 10.4, y0 - 1, y1 + 1, zc, zt + 1)          # 폭 20.8: 바닥에 알루미늄 깔판(폭 18)이 깔리고 그 위에 축(지름 16)이 놓인다
     p.sub('볼트구멍_M5', 'z', z0, zt, [('circle', sx * CLAMP_BOLT_X, y, 5.5) for sx in (1, -1) for y in SLOT_Y])
     return fin(p, (CLAMP_X[0], CLAMP_X[1], y0, y1, z0, zt), '축 누름틀: 허브 모터 축을 밑에서 받쳐 M5 x 50 4개로 축 받침 밑면 홈에 당긴다. 축의 깎인 면이 축 받침(알루미늄)에 눌려 돌지 못한다. 속을 다 채워 뽑는다')
 
@@ -70,14 +70,14 @@ def _():
     p = P('축깔판', False); zf = RW - AXLE_FLAT
     p.box('판', -AXP_W / 2, AXP_W / 2, SR_Y - AXP_L / 2, SR_Y + AXP_L / 2, zf - AXP_T, zf)
     p.sub('구멍', 'z', None, None, [('circle', 0, y, 5.5) for y in SLOT_Y])
-    return p, p.finish(C_STEEL, mass=0.012, expect=(-AXP_W / 2, AXP_W / 2, SR_Y - AXP_L / 2, SR_Y + AXP_L / 2, zf - AXP_T, zf), props={'설명': '20 계열 일자 이음판 2구멍(스테인리스, 35 x 15, 두께는 어림 3): 축의 아래 깎인 면과 누름틀 사이에 깔아 플라스틱이 패이지 않게 한다', '구분': '구매'})
+    return p, p.finish(C_ALU, mass=0.008, expect=(-AXP_W / 2, AXP_W / 2, SR_Y - AXP_L / 2, SR_Y + AXP_L / 2, zf - AXP_T, zf), props={'설명': '20 계열 일자 이음판 2구멍(알루미늄 6063, 40 x 18 x 4): 축의 아래 깎인 면과 누름틀 사이에 깔아 플라스틱이 패이지 않게 한다', '구분': '구매'})
 
 @part('이음판_2구멍', '구매')
 def _():
     p = P('이음판_2구멍', False); zc = ZB                       # 왼쪽 앞. 세로대 안쪽 면 홈과 축 받침 안쪽 면 홈을 잇는다
     p.box('판', LINK_X - AXP_W / 2, LINK_X + AXP_W / 2, SR_Y - 20 - AXP_T, SR_Y - 20, zc - AXP_L / 2, zc + AXP_L / 2, axis='y')
     p.sub('구멍', 'y', None, None, [('circle', LINK_X, zc - 10, 5.5), ('circle', LINK_X, zc + 10, 5.5)])
-    return p, p.finish(C_STEEL, mass=0.012, expect=(LINK_X - AXP_W / 2, LINK_X + AXP_W / 2, SR_Y - 20 - AXP_T, SR_Y - 20, zc - AXP_L / 2, zc + AXP_L / 2), props={'설명': '20 계열 일자 이음판 2구멍(스테인리스, 35 x 15, 구멍 간격 20, M5. 두께는 어림 3)', '구분': '구매'})
+    return p, p.finish(C_ALU, mass=0.008, expect=(LINK_X - AXP_W / 2, LINK_X + AXP_W / 2, SR_Y - 20 - AXP_T, SR_Y - 20, zc - AXP_L / 2, zc + AXP_L / 2), props={'설명': '20 계열 일자 이음판 2구멍(알루미늄 6063, 40 x 18 x 4, 구멍 간격 20, M5)', '구분': '구매'})
 
 @part('허브모터바퀴_8인치', '구매')
 def _():
@@ -221,8 +221,8 @@ def _(): return lump('충전대스위치', (DOCK_X[0] + SW_ROLL_X + 6.2, DOCK_X[
 def _():
     p = P('뒤롤러', True); zc = TIP_GAP + TIP_D / 2
     p.add('몸', 'y', SR_Y - TIP_W / 2, SR_Y + TIP_W / 2, [('circle', TIP_X, zc, TIP_D)])
-    p.sub('구멍', 'y', None, None, [('circle', TIP_X, zc, 8.4)])
-    return fin(p, (TIP_X - TIP_D / 2, TIP_X + TIP_D / 2, SR_Y - TIP_W / 2, SR_Y + TIP_W / 2, zc - TIP_D / 2, zc + TIP_D / 2), '뒤 굴림 바퀴(지름 40, 폭 18): 넘어짐 막이의 M8 x 45 볼트에 끼워 헛돈다. 로봇이 뒤로 기울 때만 바닥에 닿는다')
+    p.sub('구멍', 'y', None, None, [('circle', TIP_X, zc, 5.4)])
+    return fin(p, (TIP_X - TIP_D / 2, TIP_X + TIP_D / 2, SR_Y - TIP_W / 2, SR_Y + TIP_W / 2, zc - TIP_D / 2, zc + TIP_D / 2), '뒤 굴림 바퀴(지름 40, 폭 18): 넘어짐 막이의 M5 x 50 볼트에 끼워 헛돈다. 로봇이 뒤로 기울 때만 바닥에 닿는다')
 @part('전원스위치', '구매')
 def _(): return post('전원스위치', PANEL_HOLE_X, 0, PANEL[5], 30, 20, 23, C_MOTOR, 0.02, '둥근 전원 스위치 20 mm (주 릴레이를 켠다)')
 
@@ -493,7 +493,7 @@ def _():
     p.box('붙임판', x0, x0 + 58, SR_Y - 18, SR_Y + 18, ZB - 6, ZB)
     p.box('몸', x0, x0 + 36, SR_Y - 16, SR_Y + 16, zb, ZB - 6)
     p.cutbox('바퀴자리', x0 - 1, x0 + 37, SR_Y - TIP_W / 2 - 0.75, SR_Y + TIP_W / 2 + 0.75, zb - 1, zc + TIP_D / 2 + 3)
-    p.sub('바퀴축구멍_M8', 'y', None, None, [('circle', TIP_X, zc, 8.3)])
+    p.sub('바퀴축구멍_M5', 'y', None, None, [('circle', TIP_X, zc, 5.3)])
     p.sub('볼트구멍_M5', 'z', ZB - 6, ZB, [('circle', x0 + 48, y, 5.5) for y in SLOT_Y])
     return fin(p, (x0, x0 + 58, SR_Y - 18, SR_Y + 18, zb, ZB), '넘어짐 막이: 옆 세로대 뒤끝 밑면에 M5 2개로 붙어 굴림 바퀴를 문다. 뒤로 기울면 바퀴가 바닥에 닿아 받친다(누르는 힘은 몸통이 세로대로 바로 전한다)')
 
