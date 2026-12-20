@@ -15,7 +15,7 @@ def rib(x0):
     return Pos(x0, 0, 0) * extrude(f, P.RIB_T)
 st = []
 def rec(name, s): st.append({'name': name, 'vol': s.volume, 'com': list(tuple(s.center(CenterOf.MASS)))}); return s
-s = rec('plate', box(-P.HALF_W, P.HALF_W, -P.T, 0, P.Z_REAR, P.Z_FRONT))
+s = rec('plate', box(-P.HALF_W, P.HALF_W, -P.T, 0, P.PLATE_REAR, P.Z_FRONT))
 s = rec('lip', s + box(-P.HALF_W, P.HALF_W, -P.T - P.BAR_H, -P.T, P.BAR_FRONT, P.BAR_FRONT + P.LIP_T))
 s = rec('rib_in', s + rib(P.RIB_X[0]))
 s = rec('rib_out', s + rib(P.RIB_X[1]))
@@ -24,16 +24,16 @@ for x, z in P.ARM_HOLES: h = h - vcyl(x, z, P.ARM_HOLE_D)
 s = rec('arm_holes', h)
 for x, z in P.ARM_HOLES: h = h - hexprism(x, z)
 s = rec('nuts', h)
-for z in P.SLOT_Z: h = h - vcyl(P.BAR_HOLE_X, z, P.BAR_HOLE_D)
+for z in P.SLOT_Z_ALL: h = h - vcyl(P.BAR_HOLE_X, z, P.BAR_HOLE_D)
 s = rec('bar_holes', h)
 # 대칭
-m = box(-P.HALF_W, P.HALF_W, -P.T, 0, P.Z_REAR, P.Z_FRONT) + box(-P.HALF_W, P.HALF_W, -P.T - P.BAR_H, -P.T, P.BAR_FRONT, P.BAR_FRONT + P.LIP_T)
+m = box(-P.HALF_W, P.HALF_W, -P.T, 0, P.PLATE_REAR, P.Z_FRONT) + box(-P.HALF_W, P.HALF_W, -P.T - P.BAR_H, -P.T, P.BAR_FRONT, P.BAR_FRONT + P.LIP_T)
 for sg in (1, -1):
     for x0 in P.RIB_X: m = m + (rib(x0) if sg > 0 else mirror(rib(x0), Plane.YZ))
     for x, z in P.ARM_HOLES: m = m - vcyl(sg*x, z, P.ARM_HOLE_D) - (hexprism(x, z) if sg > 0 else mirror(hexprism(x, z), Plane.YZ))
-    for z in P.SLOT_Z: m = m - vcyl(sg*P.BAR_HOLE_X, z, P.BAR_HOLE_D)
+    for z in P.SLOT_Z_ALL: m = m - vcyl(sg*P.BAR_HOLE_X, z, P.BAR_HOLE_D)
 s = rec('mirror', m)
-ve = [e for e in m.edges().filter_by(Axis.Y) if abs(abs(e.center().X) - P.HALF_W) < 1e-6 and (abs(e.center().Z - P.Z_REAR) < 1e-6 or abs(e.center().Z - P.Z_FRONT) < 1e-6) and e.length > P.T - 0.1 and e.center().Y > -P.T]
+ve = [e for e in m.edges().filter_by(Axis.Y) if abs(abs(e.center().X) - P.HALF_W) < 1e-6 and (abs(e.center().Z - P.PLATE_REAR) < 1e-6 or abs(e.center().Z - P.Z_FRONT) < 1e-6) and e.length > P.T - 0.1 and e.center().Y > -P.T]
 print('corner edges', len(ve))
 m = fillet(ve, P.CORNER_R); s = rec('fillet', m)
 top = [f for f in m.faces() if abs(f.center().Y) < 1e-6 and f.area > 1000][0]

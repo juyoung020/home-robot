@@ -13,7 +13,7 @@ REF = os.path.join(HERE, '..', 'ref', 'arm', 'SO-ARM100')
 seat = trimesh.load(os.path.join(HERE, '팔받침.STL'), force='mesh')
 if seat.extents.max() < 1: seat.apply_scale(1000); log('STL 단위가 m 라서 1000 배 함')
 log('== 1. STL 다시 읽기')
-log('상자', seat.bounds.round(3).tolist(), '기대 [-62,-30,-27.5]~[62,0,73]')
+log('상자', seat.bounds.round(3).tolist(), '기대 [-62,-30,%s]~[62,0,73]' % P.PLATE_REAR + '')
 log('덩어리 수', len(seat.split(only_watertight=False)), '| 닫힌 면', seat.is_watertight, '| 삼각형', len(seat.faces))
 tw = json.load(open(os.path.join(HERE, 'seat_twin_stages.json')))[-1]
 log('부피', round(seat.volume, 1), '쌍둥이', round(tw['vol'], 1), '차', round(seat.volume - tw['vol'], 1), '(STL 은 원을 다각형으로 잘라 조금 다르다)')
@@ -52,7 +52,7 @@ def gap(name, m, pts):
     """링크 표면(촘촘한 점 12 만 개)에서 pts 까지 가장 가까운 거리(mm). 점 간격 탓에 약 0.5 mm 까지는 오차"""
     if name not in _tree: _tree[name] = cKDTree(np.vstack([m.vertices, m.sample(120000)]))
     return float(_tree[name].query(pts)[0].min())
-bar = box(-185, 185, -P.T - P.BAR_H, -P.T, P.Z_REAR, P.BAR_FRONT)
+bar = box(-185, 185, -P.T - P.BAR_H, -P.T, P.Z_REAR - P.BAR_W, P.BAR_FRONT)   # 2040 두 줄
 log('2040 막대 <-> 받침 겹친 부피', round(ovl(seat, bar), 2), 'mm3')
 links = arm.posed_mesh(poses.FOLD, BT, per_link=True)
 bl = links['base_link'] if 'base_link' in links else list(links.values())[0]
@@ -77,7 +77,7 @@ for sg in (1, -1):
         pts = np.vstack([tool.vertices, tool.sample(4000)])
         r = {k: round(gap(k, m, pts), 1) for k, m in links.items()}
         log(f'  팔 볼트 ({sg * x:+.2f}, {z:+.2f}) 위 드라이버 길(지름 8, 높이 150 까지): 가장 가까운 링크 {min(r, key=r.get)} 틈 {min(r.values())} mm')
-    for z in P.SLOT_Z:
+    for z in P.SLOT_Z_ALL:
         both = trimesh.util.concatenate([cyl(sg * P.BAR_HOLE_X, z, 10.0, 0.0, 6.0), cyl(sg * P.BAR_HOLE_X, z, 8.0, 6.0, 150)])   # 와셔·머리 + 드라이버 길
         pts = np.vstack([both.vertices, both.sample(5000)])
         r = {k: round(gap(k, m, pts), 1) for k, m in links.items()}

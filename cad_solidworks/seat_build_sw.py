@@ -142,7 +142,7 @@ def cut(sketch, name, stage, depth=None, start=0.0):
 try:
     T, W = P.T, P.HALF_W
     # 1. 받침판
-    s = Sk('윗면'); s.poly([(-W, 0, P.Z_REAR), (W, 0, P.Z_REAR), (W, 0, P.Z_FRONT), (-W, 0, P.Z_FRONT)]); n = s.close('스케치_받침판')
+    s = Sk('윗면'); s.poly([(-W, 0, P.PLATE_REAR), (W, 0, P.PLATE_REAR), (W, 0, P.Z_FRONT), (-W, 0, P.Z_FRONT)]); n = s.close('스케치_받침판')
     boss(n, '받침판', 'plate', depth=T)
     # 2. 앞턱: 프로파일 앞면에 닿는 턱
     zf = P.BAR_FRONT
@@ -165,7 +165,7 @@ try:
     n = s.close('스케치_너트자리'); cut(n, '너트자리_M4', 'nuts', depth=P.NUT_DEPTH, start=T - P.NUT_DEPTH)
     # 7. 프로파일 볼트 구멍 (M5 통과)
     s = Sk('윗면')
-    for z in P.SLOT_Z: s.circle(P.BAR_HOLE_X, 0, z, P.BAR_HOLE_D)
+    for z in P.SLOT_Z_ALL: s.circle(P.BAR_HOLE_X, 0, z, P.BAR_HOLE_D)
     n = s.close('스케치_프로파일볼트구멍'); cut(n, '프로파일볼트구멍_M5', 'bar_holes')
     # 8. 좌우 대칭
     done = False
@@ -190,7 +190,7 @@ try:
         v0, v1 = call(e, 'GetStartVertex'), call(e, 'GetEndVertex')
         if v0 is None or v1 is None: continue
         p0, p1 = [c * 1e3 for c in call(v0, 'GetPoint')], [c * 1e3 for c in call(v1, 'GetPoint')]
-        if near(p0[0], p1[0]) and near(p0[2], p1[2]) and near(abs(p0[0]), W) and (near(p0[2], P.Z_REAR) or near(p0[2], P.Z_FRONT)) \
+        if near(p0[0], p1[0]) and near(p0[2], p1[2]) and near(abs(p0[0]), W) and (near(p0[2], P.PLATE_REAR) or near(p0[2], P.Z_FRONT)) \
                 and near(max(p0[1], p1[1]), 0) and near(min(p0[1], p1[1]), -T):
             e.Select4(True, seldata(1)); n_e += 1
     f = fm.FeatureFillet(195, P.CORNER_R * MM, 0, 0)
@@ -215,7 +215,7 @@ try:
     model.ShowNamedView2('*Isometric', 7); model.ViewZoomtofit2()
     try:
         cp = ext.CustomPropertyManager('')
-        for k, v in (('설명', 'SO-101 팔 받침 (2040 어깨 막대용)'), ('재질', 'PLA'), ('볼트', 'M4x25 접시머리 4 + M4 너트 4, M5x16 4 + 와셔 + 20 계열 홈 너트 4')): cp.Add3(k, 30, v, 2)
+        for k, v in (('설명', 'SO-101 팔 받침 (2040 두 줄 어깨 막대용: 두 줄을 함께 문다)'), ('재질', 'PLA'), ('볼트', 'M4x25 접시머리 4 + M4 너트 4, M5x16 8 + 와셔 + 20 계열 홈 너트 8')): cp.Add3(k, 30, v, 2)
     except Exception as ex: log('사용자 속성 실패', repr(ex)[:80])
     e = VARIANT(pythoncom.VT_BYREF | pythoncom.VT_I4, 0); w = VARIANT(pythoncom.VT_BYREF | pythoncom.VT_I4, 0)
     p = os.path.join(HERE, '팔받침.SLDPRT')

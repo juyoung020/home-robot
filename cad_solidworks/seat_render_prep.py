@@ -20,9 +20,9 @@ def box(x0, x1, y0, y1, z0, z1):
     b = trimesh.creation.box([x1 - x0, y1 - y0, z1 - z0]); b.apply_translation([(x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2]); return b
 seat = trimesh.load(os.path.join(HERE, '팔받침.STL'), force='mesh'); save(seat, 'seat')
 # 2040 막대(홈 모양만 흉내): 윗면·밑면 홈 2 줄씩, 앞·뒤 1 줄씩
-yb, yt, zr, zf = -P.T - P.BAR_H, -P.T, P.Z_REAR, P.BAR_FRONT
+yb, yt, zr, zf = -P.T - P.BAR_H, -P.T, P.Z_REAR - P.BAR_W, P.BAR_FRONT   # 2040 두 줄
 bar = box(-150, 150, yb, yt, zr, zf)
-cuts = [box(-151, 151, yt - 6, yt + 1, z - 3, z + 3) for z in P.SLOT_Z] + [box(-151, 151, yb - 1, yb + 6, z - 3, z + 3) for z in P.SLOT_Z]
+cuts = [box(-151, 151, yt - 6, yt + 1, z - 3, z + 3) for z in P.SLOT_Z_ALL] + [box(-151, 151, yb - 1, yb + 6, z - 3, z + 3) for z in P.SLOT_Z_ALL]
 cuts += [box(-151, 151, (yb + yt) / 2 - 3, (yb + yt) / 2 + 3, zf - 6, zf + 1), box(-151, 151, (yb + yt) / 2 - 3, (yb + yt) / 2 + 3, zr - 1, zr + 6)]
 bar = trimesh.boolean.difference([bar] + cuts, engine='manifold'); save(bar, 'bar')
 HEAD_Y = 16.5
@@ -32,7 +32,7 @@ for sg in (1, -1):
         ab += [cone(sg * x, z, 4.0, 8.0, HEAD_Y - 2.0, HEAD_Y), cyl(sg * x, z, 4.0, HEAD_Y - 25, HEAD_Y - 2.0)]
         n = trimesh.creation.cylinder(radius=7.0 / 2 / math.cos(math.pi / 6), height=3.2, sections=6)
         n.apply_transform(trimesh.transformations.rotation_matrix(math.pi / 2, [1, 0, 0])); n.apply_translation([sg * x, -P.T + P.NUT_DEPTH - 1.6, z]); nuts.append(n)
-    for z in P.SLOT_Z:
+    for z in P.SLOT_Z_ALL:
         bb += [cyl(sg * P.BAR_HOLE_X, z, 10, 0, 1), cyl(sg * P.BAR_HOLE_X, z, 8.5, 1, 6), cyl(sg * P.BAR_HOLE_X, z, 5, -15, 1)]
 save(trimesh.util.concatenate(ab), 'arm_bolts'); save(trimesh.util.concatenate(nuts), 'nuts'); save(trimesh.util.concatenate(bb), 'bar_bolts')
 arm = SO101(); q = dict(poses.FOLD); q['shoulder_pan'] = 0.0
