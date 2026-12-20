@@ -113,6 +113,8 @@ for i, (st, (hw, todo, warn)) in enumerate(zip(SP, STEP), 1):
     hws = ''.join(f'<div class="hw">{icon(k, s)}<span><b>× {n}</b>{esc(s)}</span></div>' for k, s, n in hw)
     lis = ''.join(f'<li><label><input type="checkbox" data-k="s{i}-{j}"><span>{esc(t)}</span></label></li>' for j, t in enumerate(todo))
     w = f'<p class="warn">{esc(warn)}</p>' if warn else ''
+    if st['title'] in ('전기 부품', '충전대: 스위치와 캠'):
+        w += '<p class="wl">선 잇기는 <a href="../배선/배선_설명서.html">배선 설명서</a>(모든 핀을 실제 자리대로 그린 그림 8장)를 따릅니다.</p>'
     cards.append(f'''<section class="step" id="s{i}"><div class="no">{i}</div><h2>{esc(st["title"])}</h2>
 <div class="body"><div class="pic"><img src="img/step_{i:02d}.jpg" alt="{esc(st["title"])} 조립 그림"></div>
 <aside><h3>부품</h3><div class="pts">{parts}</div>{f"<h3>나사·너트</h3><div class='hws'>{hws}</div>" if hw else ""}</aside></div>
@@ -153,10 +155,11 @@ ol.todo{{margin:12px 0 0;padding:0;list-style:none;counter-reset:t}}
 ol.todo li{{border-top:1px solid #eee}} ol.todo label{{display:grid;grid-template-columns:26px 1fr;gap:8px;padding:9px 0;cursor:pointer}}
 ol.todo input{{width:20px;height:20px;margin:2px 0 0;accent-color:#2f8f5b}} ol.todo input:checked+span{{color:#999;text-decoration:line-through}}
 table{{width:100%;border-collapse:collapse;font-size:14px}} td,th{{text-align:start;padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top}} th{{color:#5d6470;font-weight:600;font-size:13px}}
+a{{color:#1d5fa8}} .wl{{background:#eef4fb;border-radius:8px;padding:9px 12px;margin:12px 0 4px;font-size:15px}}
 footer{{color:#5d6470;font-size:13px;padding:10px 0 40px}}
 @media print{{body{{background:#fff}}section.step{{break-inside:avoid;border:0}}ol.todo input{{display:none}}}}
 </style></head><body><div class="wrap">
-<header><h1>집안일 로봇 v6 조립 설명서</h1><p class="lead">그림마다 이번에 붙일 부품만 색이 있고, 이미 붙인 부품은 옅은 회색입니다. 파란 점선과 화살표는 부품이 들어가는 방향입니다.</p></header>
+<header><h1>집안일 로봇 v6 조립 설명서</h1><p class="lead"><a href="../배선/배선_설명서.html">배선 설명서 →</a></p><p class="lead">그림마다 이번에 붙일 부품만 색이 있고, 이미 붙인 부품은 옅은 회색입니다. 파란 점선과 화살표는 부품이 들어가는 방향입니다.</p></header>
 <div class="cover"><img src="img/cover_front.jpg" alt="완성 모습 앞"><img src="img/cover_side.jpg" alt="완성 모습 옆"></div>
 <div class="box"><div class="legend"><span><i style="background:#8cadd9"></i>알루미늄·금속 기성품</span><span><i style="background:#f59e38"></i>3D 출력 부품(실물은 검정)</span><span><i style="background:#54ad99"></i>전기 부품</span><span><i style="background:#6b7079"></i>모터·바퀴</span><span><i style="background:#e6e6e6"></i>이미 붙인 부품</span></div></div>
 <div class="box"><h3>준비할 공구</h3><p style="margin:0">육각 렌치 2, 2.5, 3, 4 · 십자 드라이버 · 직각자 · 버니어 캘리퍼스 · 납땜 인두 · 멀티미터. 드릴과 톱은 쓰지 않습니다.</p></div>
