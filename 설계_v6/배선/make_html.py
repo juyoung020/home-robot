@@ -56,6 +56,7 @@ footer{{color:#5d6470;font-size:13px;padding:10px 0 40px}}
 <header><h1>집안일 로봇 v6 배선 설명서</h1><p class="lead">부품마다 데이터시트·판매 사진에 있는 핀을 판 위 실제 자리 그대로 모두 그렸습니다. 선마다 번호가 있고, 아래 선 표에 출발 핀과 도착 핀이 있습니다.</p>
 <p class="lead"><a href="../설명서/조립_설명서.html">← 조립 설명서</a></p></header>
 <div class="box"><div class="legend"><span><i style="background:#d62728"></i>+ 전원</span><span><i style="background:#111"></i>GND, -</span><span><i style="background:#e6b800"></i>변환기 출력(노랑 선) · 홀 노랑</span><span><i style="background:#1f5fbf"></i>신호</span><span><i style="background:#8e44ad"></i>신호 둘째</span><span><i style="background:#999"></i>USB 선</span></div></div>
+<div class="box" id="all"><h3>전체 배선도(한 장)</h3><a href="img/w_all.png"><img src="img/w_all.png" alt="전체 배선도" style="width:100%;display:block;border:1px solid #eee;border-radius:8px"></a><p class="tap">모든 부품·모든 핀·선 97가닥을 한 장에 그렸습니다. 선 번호 "3-8" 은 아래 배선 3 의 선 8 입니다. 누르면 원본 크기(4300 × 3700)로 열려 확대해 볼 수 있습니다.</p></div>
 <div class="box"><h3>순서</h3><ol style="margin:0;padding-inline-start:20px">{toc}</ol></div>
 <div class="box"><h3>준비할 공구</h3><p style="margin:0">납땜 인두 · 열풍기 또는 라이터(열수축) · 와이어 스트리퍼 · 압착기 · 작은 일자 드라이버(단자대) · 멀티미터.</p></div>
 <div class="box"><h3>시작 전에</h3><ol style="margin:0;padding-inline-start:20px">

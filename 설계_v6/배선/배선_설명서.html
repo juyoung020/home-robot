@@ -29,11 +29,12 @@ footer{color:#5d6470;font-size:13px;padding:10px 0 40px}
 <header><h1>집안일 로봇 v6 배선 설명서</h1><p class="lead">부품마다 데이터시트·판매 사진에 있는 핀을 판 위 실제 자리 그대로 모두 그렸습니다. 선마다 번호가 있고, 아래 선 표에 출발 핀과 도착 핀이 있습니다.</p>
 <p class="lead"><a href="../설명서/조립_설명서.html">← 조립 설명서</a></p></header>
 <div class="box"><div class="legend"><span><i style="background:#d62728"></i>+ 전원</span><span><i style="background:#111"></i>GND, -</span><span><i style="background:#e6b800"></i>변환기 출력(노랑 선) · 홀 노랑</span><span><i style="background:#1f5fbf"></i>신호</span><span><i style="background:#8e44ad"></i>신호 둘째</span><span><i style="background:#999"></i>USB 선</span></div></div>
+<div class="box" id="all"><h3>전체 배선도(한 장)</h3><a href="img/w_all.png"><img src="img/w_all.png" alt="전체 배선도" style="width:100%;display:block;border:1px solid #eee;border-radius:8px"></a><p class="tap">모든 부품·모든 핀·선 97가닥을 한 장에 그렸습니다. 선 번호 "3-8" 은 아래 배선 3 의 선 8 입니다. 누르면 원본 크기(4300 × 3700)로 열려 확대해 볼 수 있습니다.</p></div>
 <div class="box"><h3>순서</h3><ol style="margin:0;padding-inline-start:20px"><li><a href="#w_01">배선 1. 배터리 → 주 퓨즈 40 A → 주 릴레이 → + 줄 · - 줄</a></li><li><a href="#w_02">배선 2. + 줄 → 12 V 정전압기 · 5 V 강압기 · 모터 릴레이(비상 정지)</a></li><li><a href="#w_03">배선 3. 모터 + 줄 → ODESC 전원 · 제동 저항 · 24 V 승압기 → SERVO42D · 제동 릴레이 코일</a></li><li><a href="#w_04">배선 4. 허브 모터 굵은 선 3가닥 ↔ 제동 릴레이 LY4NJ ↔ ODESC 모터 단자</a></li><li><a href="#w_05">배선 5. 허브 모터 홀 센서 5핀 → ODESC 엔코더 머리핀(12핀)</a></li><li><a href="#w_06">배선 6. SERVO42D: 스테퍼 4선 · 아래 끝 스위치 · RS485 / 위 끝 스위치 → 라즈베리파이</a></li><li><a href="#w_07">배선 7. 12 V → 서보 보드 2장 · 5 V → 라즈베리파이 · USB · 관성 센서</a></li><li><a href="#w_08">배선 8. 충전대 → 범퍼 접점 볼트 → 이상 다이오드 → 퓨즈 10 A → 배터리 선 B</a></li></ol></div>
 <div class="box"><h3>준비할 공구</h3><p style="margin:0">납땜 인두 · 열풍기 또는 라이터(열수축) · 와이어 스트리퍼 · 압착기 · 작은 일자 드라이버(단자대) · 멀티미터.</p></div>
 <div class="box"><h3>시작 전에</h3><ol style="margin:0;padding-inline-start:20px">
 <li>배터리 XT90 은 배선 1~8 을 다 마칠 때까지 꽂지 않습니다.</li>
-<li>그림에 노란 글씨 "확인" 이 붙은 핀은 판매 글·사진으로 자리를 못 정한 것입니다. 부품의 실크 글자나 멀티미터로 먼저 확인합니다.</li>
+<li>그림에서 "확인" 이 붙은 핀은 판매 글·사진으로 자리를 못 정한 것입니다. 부품의 실크 글자나 멀티미터로 먼저 확인합니다.</li>
 <li>선은 순서 목록의 선 번호대로 하나씩 잇고 체크합니다. 체크는 이 기기에 저장됩니다.</li></ol></div>
 <section class="step" id="w_01"><div class="no">1</div><h2>배터리 → 주 퓨즈 40 A → 주 릴레이 → + 줄 · - 줄</h2><p class="sub">전원 스위치는 큰 전류를 끊지 않고 주 릴레이의 코일만 켠다. &quot;줄&quot; 은 선 여러 가닥을 한 점에 납땜해 열수축으로 싼 갈래점이다.</p>
 <div class="pic"><a href="img/w_01.png"><img src="img/w_01.png" alt="배선 1. 배터리 → 주 퓨즈 40 A → 주 릴레이 → + 줄 · - 줄" loading="lazy"></a><p class="tap">그림을 누르면 크게 열립니다. 회색 핀은 이 단계에서 쓰지 않습니다.</p></div>
